@@ -1,0 +1,147 @@
+﻿
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#171512" />
+  <meta name="description" content="Gabriela Bueno Events ofrece planificación y coordinación de bodas, quinceañeras y todo tipo de eventos en Florida." />
+  <title>Gabriela Bueno Events | Event Planning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{--ink:#171512;--cream:#f7f3ec;--gold:#c7a66a;--muted:#746e65;--white:#fff;--line:rgba(23,21,18,.13)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+    .topbar{position:absolute;z-index:5;top:0;left:0;width:100%;color:#fff}.nav{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.22)}.brand{display:flex;align-items:center;gap:12px;font-family:'Playfair Display',serif;font-size:23px;letter-spacing:.04em;line-height:1.05}.brand img{width:58px;height:58px;object-fit:contain;border-radius:50%;background:rgba(255,255,255,.92)}.brand small{display:block;font:10px 'DM Sans',sans-serif;letter-spacing:.34em;text-transform:uppercase;margin-top:7px;color:#e3d1ad}.links{display:flex;gap:29px;align-items:center;font-size:12px;letter-spacing:.09em;text-transform:uppercase}.links a{opacity:.9}.links a:hover{color:#e4c58d}.right-nav{display:flex;gap:15px;align-items:center}.lang{border:1px solid rgba(255,255,255,.55);background:transparent;color:#fff;border-radius:30px;padding:8px 12px;font:600 11px 'DM Sans';letter-spacing:.08em;cursor:pointer}.lang:hover{background:#fff;color:var(--ink)}
+    .hero{min-height:740px;height:92vh;max-height:900px;display:flex;align-items:center;position:relative;color:#fff;background:linear-gradient(90deg,rgba(15,14,12,.82),rgba(15,14,12,.48) 54%,rgba(15,14,12,.12)),url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=2200&q=85') center/cover}.hero:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,11,9,.35),transparent 35%);pointer-events:none}.hero-content{position:relative;z-index:1;padding-top:70px;max-width:700px}.eyebrow{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#e3c58f;font-weight:600}.hero h1{font:clamp(48px,7vw,88px)/1.05 'Playfair Display',serif;font-weight:500;margin:22px 0}.hero p{font-size:16px;line-height:1.8;color:rgba(255,255,255,.82);max-width:530px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 23px;border:1px solid var(--gold);background:var(--gold);color:#171512;font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;transition:.2s}.btn:hover{background:#dfc18b;border-color:#dfc18b;transform:translateY(-2px)}.btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}.btn-outline:hover{color:var(--ink)}.hero-note{position:absolute;z-index:1;bottom:38px;right:0;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.7)}
+    section{padding:105px 0}.intro{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}.section-label{color:#a17d43;font-size:10px;letter-spacing:.25em;text-transform:uppercase;font-weight:700}.intro h2,.section-heading h2,.contact h2{font:clamp(36px,4.5vw,57px)/1.15 'Playfair Display',serif;font-weight:500;margin:18px 0}.intro p,.service-card p,.contact p{color:var(--muted);line-height:1.85;font-size:14px}
+    .india{background:#eee9e0}.india-inner{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.india h2{font:clamp(36px,4.5vw,57px)/1.15 'Playfair Display',serif;font-weight:500;margin:18px 0}.india p{color:var(--muted);line-height:1.85;font-size:14px}.india-art{min-height:390px;background:url('https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=1200&q=85') center/cover no-repeat}
+
+    /* IMAGEN DE LA SECCIÓN NOSOTROS */
+    .intro-art{
+      min-height:420px;
+      position:relative;
+      background-image:url('nosotros.jpg');
+      background-position:center;
+      background-size:cover;
+      background-repeat:no-repeat;
+    }
+
+    .intro-art:after{content:'';position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);z-index:-1}.services{background:#ee e8de;background:#eee9e0}.section-heading{text-align:center;max-width:650px;margin:0 auto 52px}.section-heading p{color:var(--muted);line-height:1.8;font-size:14px}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service-card{background:var(--cream);padding:35px 30px;min-height:240px;border:1px solid rgba(23,21,18,.07)}.service-number{font:30px 'Playfair Display',serif;color:var(--gold)}.service-card h3{font:25px 'Playfair Display',serif;font-weight:500;margin:19px 0 10px}.gallery{padding-bottom:90px}.gallery-grid{display:grid;grid-template-columns:1.15fr .85fr .85fr;grid-template-rows:230px 230px;gap:14px}.gallery-grid img{width:100%;height:100%;object-fit:cover;display:block}.gallery-grid img:first-child{grid-row:span 2}.gallery-grid img:last-child{grid-column:2 / 4}.contact{background:var(--ink);color:#fff}.contact-inner{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}.contact p{color:rgba(255,255,255,.66)}.contact-details{margin-top:28px;display:grid;gap:15px;color:#e6d5b7;font-size:14px}.socials{display:flex;gap:20px;flex-wrap:wrap;margin-top:28px}.socials a{font-size:11px;text-transform:uppercase;letter-spacing:.12em;border-bottom:1px solid var(--gold);padding-bottom:6px}.contact-box{border:1px solid rgba(199,166,106,.45);padding:38px}.contact-box h3{font:30px 'Playfair Display',serif;font-weight:500;margin:0 0 12px}.contact-box .btn{margin-top:12px}.footer{background:#100f0d;color:rgba(255,255,255,.55);padding:23px 0;font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.whatsapp{position:fixed;z-index:10;right:22px;bottom:22px;background:#238b59;color:#fff;border-radius:50px;padding:14px 19px;font-size:12px;font-weight:700;box-shadow:0 7px 25px #0003}.whatsapp:hover{background:#1c744a}
+    @media(max-width:800px){.links{display:none}.nav{height:76px}.hero{min-height:680px;height:88vh;background-position:58% center}.hero-content{padding-top:45px}.intro,.india-inner,.contact-inner{grid-template-columns:1fr;gap:45px}.intro-art{min-height:330px;margin-right:18px}.india-art{min-height:300px}.service-grid{grid-template-columns:1fr}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:190px 190px 190px}.gallery-grid img:first-child{grid-row:auto}.gallery-grid img:last-child{grid-column:auto}.gallery-grid img{min-height:0}.contact-box{padding:28px}.hero-note{right:22px}}
+    @media(max-width:480px){.wrap{width:min(100% - 34px,1160px)}.hero h1{font-size:49px}.hero p{font-size:14px}.hero{min-height:650px}.gallery-grid{gap:9px;grid-template-rows:145px 145px 145px}.brand{font-size:20px}.brand img{width:48px;height:48px}section{padding:78px 0}}
+  </style>
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#home"><img src="GBE.webp" alt="Gabriela Bueno Events logo"><span>Gabriela Bueno<small>Events · Planning · Design</small></span></a>
+      <nav class="links" aria-label="Main navigation">
+        <a href="#home" data-i18n="navHome">Inicio</a><a href="#about" data-i18n="navAbout">Nosotros</a><a href="#services" data-i18n="navServices">Servicios</a><a href="Interac.html">India</a><a href="#gallery" data-i18n="navGallery">Galería</a><a href="#contact" data-i18n="navContact">Contacto</a>
+      </nav>
+      <div class="right-nav"><button class="lang" id="languageToggle" type="button" aria-label="Switch language">EN</button></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-content">
+        <div class="eyebrow" data-i18n="heroEyebrow">Florida · Diseñamos momentos inolvidables</div>
+        <h1 data-i18n="heroTitle">Tu historia,<br>celebrada con estilo.</h1>
+        <p data-i18n="heroText">Creamos experiencias memorables cuidando cada detalle. Desde la primera idea hasta el último momento, hacemos que tu celebración se sienta única.</p>
+        <div class="actions"><a class="btn" href="#contact" data-i18n="heroCta">Hablemos de tu evento</a><a class="btn btn-outline" href="#services" data-i18n="heroMore">Descubrir servicios</a></div>
+      </div>
+      <div class="wrap hero-note" data-i18n="heroNote">Elegancia en cada detalle</div>
+    </section>
+
+    <section id="about">
+      <div class="wrap intro">
+        <div><div class="section-label" data-i18n="aboutLabel">Un evento. Una experiencia.</div><h2 data-i18n="aboutTitle">Los momentos especiales merecen una planificación extraordinaria.</h2><p data-i18n="aboutText">Con base en Florida, Gabriela Bueno Events transforma tus ideas en celebraciones memorables. Nos especializamos en bodas y quinceañeras, y también planificamos todo tipo de eventos, cuidando cada detalle para que disfrutes cada momento.</p><p data-i18n="aboutText2">Cuéntanos qué imaginas y empecemos a darle forma.</p><a class="btn" href="#contact" data-i18n="aboutCta">Conócenos</a></div>
+        <div class="intro-art" role="img" aria-label="Elegant event table setting"></div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="wrap"><div class="section-heading"><div class="section-label" data-i18n="servicesLabel">Qué hacemos</div><h2 data-i18n="servicesTitle">Cada detalle cuenta.</h2><p data-i18n="servicesIntro">Te acompañamos en cada etapa para que disfrutes la celebración mientras nosotros cuidamos la planificación.</p></div>
+        <div class="service-grid">
+          <article class="service-card"><div class="service-number">01</div><h3 data-i18n="service1Title">Bodas</h3><p data-i18n="service1Text">Planificación y coordinación de bodas llenas de significado, elegancia y detalles que cuentan su historia.</p></article>
+          <article class="service-card"><div class="service-number">02</div><h3 data-i18n="service2Title">Quinceañeras</h3><p data-i18n="service2Text">Celebraciones especiales diseñadas para hacer realidad una noche inolvidable.</p></article>
+          <article class="service-card"><div class="service-number">03</div><h3 data-i18n="service3Title">Todo tipo de eventos</h3><p data-i18n="service3Text">Cumpleaños, baby showers, eventos corporativos y celebraciones personalizadas para cada ocasión.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="india" id="india">
+      <div class="wrap india-inner">
+        <div class="india-copy">
+          <div class="section-label">Celebraciones indias</div>
+          <h2>Tradición, color y momentos inolvidables.</h2>
+          <p>Diseñamos y coordinamos celebraciones indias con atención a cada tradición y detalle, desde el Mehndi y el Sangeet hasta la ceremonia y la recepción.</p>
+          <a class="btn" href="Interac.html">Descubre nuestras celebraciones indias</a>
+        </div>
+        <div class="india-art" role="img" aria-label="Decoración para una celebración india"></div>
+      </div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <div class="wrap"><div class="section-heading"><div class="section-label" data-i18n="galleryLabel">Inspiración</div><h2 data-i18n="galleryTitle">Celebraciones para recordar.</h2><p data-i18n="galleryText">Bodas, quinceañeras y celebraciones especiales: cada evento merece una mirada única.</p></div>
+        <div class="gallery-grid">
+          <img src="girl.webp" alt="Birthday party" loading="lazy">
+          <img src="decor.webp" alt="Elegant event decoration" loading="lazy">
+          <img src="table.webp" alt="Elegant event celebration details" loading="lazy">
+          <img src="dance.webp" alt="Celebration venue" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-inner">
+        <div><div class="section-label" data-i18n="contactLabel">Hagamos que suceda</div><h2 data-i18n="contactTitle">Tu próximo evento comienza aquí.</h2><p data-i18n="contactText">Estamos listas para escuchar tus ideas y ayudarte a planificar una celebración especial. Escríbenos y conversemos sobre tu evento.</p><div class="contact-details"><a href="tel:+19412846931">+1 (941) 284-6931</a><a href="https://wa.me/19412846931" target="_blank" rel="noopener">WhatsApp · +1 (941) 284-6931</a></div><div class="socials"><a href="https://www.instagram.com/glamourgaby/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/glamourdesign04/" target="_blank" rel="noopener">Facebook</a><a href="https://www.tiktok.com/@glamourgaby" target="_blank" rel="noopener">TikTok</a></div></div>
+        <div class="contact-box"><h3 data-i18n="boxTitle">Hablemos de tu celebración.</h3><p data-i18n="boxText">Cuéntanos qué tienes en mente. Será un placer ayudarte a convertirlo en un momento inolvidable.</p><a class="btn" href="https://wa.me/19412846931" target="_blank" rel="noopener" data-i18n="boxCta">Contactar por WhatsApp</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="wrap footer-inner"><span>© <span id="year"></span> Gabriela Bueno Events. <span data-i18n="rights">Todos los derechos reservados.</span></span><span data-i18n="footerTag">Celebraciones con intención y estilo.</span></div></footer>
+  <a class="whatsapp" href="https://wa.me/19412846931" target="_blank" rel="noopener" data-i18n="whatsapp">WhatsApp</a>
+
+  <script>
+    const translations = {
+      es: {
+        navHome:'Inicio',navAbout:'Nosotros',navServices:'Servicios',navGallery:'Galería',navContact:'Contacto',
+        heroEyebrow:'Florida · Diseñamos momentos inolvidables',heroTitle:'Tu historia,<br>celebrada con estilo.',heroText:'Creamos experiencias memorables cuidando cada detalle. Desde la primera idea hasta el último momento, hacemos que tu celebración se sienta única.',heroCta:'Hablemos de tu evento',heroMore:'Descubrir servicios',heroNote:'Elegancia en cada detalle',
+        aboutLabel:'Un evento. Una experiencia.',aboutTitle:'Los momentos especiales merecen una planificación extraordinaria.',aboutText:'Con base en Florida, Gabriela Bueno Events transforma tus ideas en celebraciones memorables. Nos especializamos en bodas y quinceañeras, y también planificamos todo tipo de eventos, cuidando cada detalle para que disfrutes cada momento.',aboutText2:'Cuéntanos qué imaginas y empecemos a darle forma.',aboutCta:'Conócenos',
+        servicesLabel:'Qué hacemos',servicesTitle:'Cada detalle cuenta.',servicesIntro:'Te acompañamos en cada etapa para que disfrutes la celebración mientras nosotros cuidamos la planificación.',service1Title:'Bodas',service1Text:'Planificación y coordinación de bodas llenas de significado, elegancia y detalles que cuentan su historia.',service2Title:'Quinceañeras',service2Text:'Celebraciones especiales diseñadas para hacer realidad una noche inolvidable.',service3Title:'Todo tipo de eventos',service3Text:'Cumpleaños, baby showers, eventos corporativos y celebraciones personalizadas para cada ocasión.',
+        galleryLabel:'Inspiración',galleryTitle:'Celebraciones para recordar.',galleryText:'Bodas, quinceañeras y celebraciones especiales: cada evento merece una mirada única.',contactLabel:'Hagamos que suceda',contactTitle:'Tu próximo evento comienza aquí.',contactText:'Estamos listas para escuchar tus ideas y ayudarte a planificar una celebración especial. Escríbenos y conversemos sobre tu evento.',boxTitle:'Hablemos de tu celebración.',boxText:'Cuéntanos qué tienes en mente. Será un placer ayudarte a convertirlo en un momento inolvidable.',boxCta:'Contactar por WhatsApp',rights:'Todos los derechos reservados.',footerTag:'Celebraciones con intención y estilo.',whatsapp:'WhatsApp'
+      },
+      en: {
+        navHome:'Home',navAbout:'About',navServices:'Services',navGallery:'Gallery',navContact:'Contact',
+        heroEyebrow:'Florida · We design unforgettable moments',heroTitle:'Your story,<br>celebrated in style.',heroText:'We create memorable experiences with care in every detail. From the first idea to the final moment, we make your celebration feel truly unique.',heroCta:'Let’s plan your event',heroMore:'Explore services',heroNote:'Elegance in every detail',
+        aboutLabel:'An event. An experience.',aboutTitle:'Special moments deserve extraordinary planning.',aboutText:'Based in Florida, Gabriela Bueno Events turns your ideas into memorable celebrations. We specialize in weddings and quinceañeras, and also plan all kinds of events with thoughtful attention to every detail.',aboutText2:'Tell us what you envision, and let’s bring it to life.',aboutCta:'Get to know us',
+        servicesLabel:'What we do',servicesTitle:'Every detail matters.',servicesIntro:'We guide you through every stage, so you can enjoy the celebration while we take care of the planning.',service1Title:'Weddings',service1Text:'Wedding planning and coordination filled with meaning, elegance, and details that tell your story.',service2Title:'Quinceañeras',service2Text:'Special celebrations thoughtfully designed to make an unforgettable night come to life.',service3Title:'All kinds of events',service3Text:'Birthdays, baby showers, corporate events, and personalized celebrations for every occasion.',
+        galleryLabel:'Inspiration',galleryTitle:'Celebrations to remember.',galleryText:'Weddings, quinceañeras, and special celebrations: every event deserves a unique touch.',contactLabel:'Let’s make it happen',contactTitle:'Your next event starts here.',contactText:'We’re ready to hear your ideas and help you plan a special celebration. Send us a message and let’s talk about your event.',boxTitle:'Let’s talk about your celebration.',boxText:'Tell us what you have in mind. We would love to help turn it into an unforgettable moment.',boxCta:'Contact us on WhatsApp',rights:'All rights reserved.',footerTag:'Meaningful celebrations, beautifully planned.',whatsapp:'WhatsApp'
+      }
+    };
+
+    let currentLanguage = 'es';
+    const toggle = document.getElementById('languageToggle');
+
+    function setLanguage(language){
+      currentLanguage = language;
+      document.documentElement.lang = language;
+      document.querySelectorAll('[data-i18n]').forEach(element => {
+        const key = element.dataset.i18n;
+        if(translations[language][key]) element.innerHTML = translations[language][key];
+      });
+      toggle.textContent = language === 'es' ? 'EN' : 'ES';
+      toggle.setAttribute('aria-label', language === 'es' ? 'Switch to English' : 'Cambiar a español');
+    }
+
+    toggle.addEventListener('click', () => setLanguage(currentLanguage === 'es' ? 'en' : 'es'));
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
