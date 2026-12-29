@@ -3,612 +3,895 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#171512" />
-  <meta name="description" content="Gabriela Bueno Events · Celebraciones indias en Florida: Mehndi, Sangeet, Haldi, bodas y recepciones con diseño, planificación y coordinación." />
-  <title>Celebraciones Indias | Gabriela Bueno Events</title>
+  <meta name="theme-color" content="#1b1915" />
+  <meta name="description" content="Gabriela Bueno Event Production Agency — South Asian Weddings & Celebrations in Florida: full-service production for Engagements, Mehndi, Haldi, Sangeet, Ceremonies, and Receptions." />
+  <title>South Asian Weddings & Celebrations | Gabriela Bueno</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
 
   <style>
-    :root{--ink:#171512;--cream:#f7f3ec;--gold:#c7a66a;--muted:#746e65;--white:#fff;--line:rgba(23,21,18,.13);--maroon:#7a1f2b;--saffron:#d98b2b}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
-    .topbar{position:absolute;z-index:5;top:0;left:0;width:100%;color:#fff}.nav{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.22)}.brand{display:flex;align-items:center;gap:12px;font-family:'Playfair Display',serif;font-size:23px;letter-spacing:.04em;line-height:1.05}.brand img{width:58px;height:58px;object-fit:contain;border-radius:50%;background:rgba(255,255,255,.92)}.brand small{display:block;font:10px 'DM Sans',sans-serif;letter-spacing:.34em;text-transform:uppercase;margin-top:7px;color:#e3d1ad}.links{display:flex;gap:29px;align-items:center;font-size:12px;letter-spacing:.09em;text-transform:uppercase}.links a{opacity:.9}.links a:hover{color:#e4c58d}.right-nav{display:flex;gap:15px;align-items:center}.lang{border:1px solid rgba(255,255,255,.55);background:transparent;color:#fff;border-radius:30px;padding:8px 12px;font:600 11px 'DM Sans';letter-spacing:.08em;cursor:pointer}.lang:hover{background:#fff;color:var(--ink)}
-
-    /* HERO */
-    .hero{min-height:740px;height:92vh;max-height:900px;display:flex;align-items:center;position:relative;color:#fff;background:linear-gradient(90deg,rgba(15,14,12,.85),rgba(15,14,12,.5) 54%,rgba(15,14,12,.15)),url('https://images.unsplash.com/photo-1587271636175-90d58cdad9c4?auto=format&fit=crop&w=2200&q=85') center/cover}
-    .hero:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,11,9,.35),transparent 35%);pointer-events:none}
-    .hero-content{position:relative;z-index:1;padding-top:70px;max-width:720px}
-    .eyebrow{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:#e3c58f;font-weight:600}
-    .hero h1{font:clamp(46px,6.5vw,84px)/1.05 'Playfair Display',serif;font-weight:500;margin:22px 0}
-    .hero p{font-size:16px;line-height:1.8;color:rgba(255,255,255,.85);max-width:540px}
-    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}
-    .btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 23px;border:1px solid var(--gold);background:var(--gold);color:#171512;font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;transition:.2s;cursor:pointer}
-    .btn:hover{background:#dfc18b;border-color:#dfc18b;transform:translateY(-2px)}
-    .btn-outline{background:transparent;color:#fff;border-color:rgba(255,255,255,.65)}.btn-outline:hover{color:var(--ink)}
-    .hero-note{position:absolute;z-index:1;bottom:38px;right:0;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.7)}
-
-    section{padding:105px 0}
-    .section-label{color:#a17d43;font-size:10px;letter-spacing:.25em;text-transform:uppercase;font-weight:700}
-    .section-heading{text-align:center;max-width:680px;margin:0 auto 52px}
-    .section-heading h2{font:clamp(34px,4.2vw,54px)/1.15 'Playfair Display',serif;font-weight:500;margin:18px 0}
-    .section-heading p{color:var(--muted);line-height:1.8;font-size:14px}
-
-    /* INTRO */
-    .intro{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}
-    .intro h2{font:clamp(34px,4.2vw,54px)/1.15 'Playfair Display',serif;font-weight:500;margin:18px 0}
-    .intro p{color:var(--muted);line-height:1.85;font-size:14px}
-    .intro-art{min-height:440px;position:relative;background-image:url('intro.jpg');background-position:center;background-size:cover}
-    .intro-art:after{content:'';position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);z-index:-1}
-
-    /* CELEBRACIONES */
-    .celebrations{background:#eee9e0}
-    .celebration-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-    .celebration-card{background:var(--cream);padding:0;min-height:340px;border:1px solid rgba(23,21,18,.07);display:flex;flex-direction:column;overflow:hidden}
-    .celebration-card .pic{height:200px;background-size:cover;background-position:center}
-    .celebration-card .body{padding:26px 26px 30px}
-    .celebration-number{font:26px 'Playfair Display',serif;color:var(--gold)}
-    .celebration-card h3{font:24px 'Playfair Display',serif;font-weight:500;margin:12px 0 8px}
-    .celebration-card p{color:var(--muted);line-height:1.75;font-size:13px;margin:0}
-
-    /* GALERÍA */
-    .gallery{padding-bottom:90px}
-    .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:14px}
-    .gallery-grid img{width:100%;height:100%;object-fit:cover;display:block}
-    .gallery-grid img.tall{grid-row:span 2}
-    .gallery-grid img.wide{grid-column:span 2}
-
-    /* SIGNATURE SERVICES */
-    .signature{background:var(--ink);color:#fff}
-    .signature .section-heading h2{color:#fff}
-    .signature .section-heading p{color:rgba(255,255,255,.66)}
-    .sig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-    .sig-card{border:1px solid rgba(199,166,106,.35);padding:28px 24px;background:rgba(255,255,255,.02)}
-    .sig-code{font-size:10px;letter-spacing:.2em;color:var(--gold);font-weight:700}
-    .sig-card h3{font:24px 'Playfair Display',serif;font-weight:500;margin:12px 0 10px}
-    .sig-card p{color:rgba(255,255,255,.68);font-size:13px;line-height:1.75;margin:0}
-    .sig-note{max-width:820px;margin:34px auto 0;font-size:12px;line-height:1.7;color:rgba(255,255,255,.55);text-align:center;font-style:italic}
-
-    /* SPACES */
-    .spaces-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-    .space-card{border:1px solid var(--line);padding:28px 22px;background:#fff}
-    .space-num{font:28px 'Playfair Display',serif;color:var(--gold)}
-    .space-card h3{font:22px 'Playfair Display',serif;font-weight:500;margin:10px 0 8px}
-    .space-card p{color:var(--muted);font-size:13px;line-height:1.7;margin:0}
-
-    /* ===== FORMULARIO INTERACTIVO ===== */
-    .quiz{background:#f1ede6;padding:105px 0}
-    .quiz-wrap{max-width:980px;margin:0 auto}
-    .quiz-progress{display:flex;gap:8px;margin-bottom:34px}
-    .quiz-progress span{flex:1;height:3px;background:#ddd6ca;border-radius:2px;transition:.3s}
-    .quiz-progress span.active{background:var(--gold)}
-    .quiz-step{display:none;animation:fadeIn .35s ease}
-    .quiz-step.active{display:block}
-    @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-    .quiz-step h3{font:clamp(26px,3.4vw,38px)/1.2 'Playfair Display',serif;font-weight:500;margin:12px 0 8px}
-    .quiz-step .sub{color:var(--muted);font-size:14px;line-height:1.75;margin:0 0 26px}
-    .quiz-card{background:#fff;padding:clamp(22px,4vw,42px);box-shadow:0 18px 55px rgba(42,35,28,.07)}
-    .quiz-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:18px 0}
-    .quiz-fields.full{grid-template-columns:1fr}
-    .quiz-fields label{display:flex;flex-direction:column;gap:8px;font-size:12px;letter-spacing:.04em;color:#5d554d}
-    .quiz-fields input,.quiz-fields select,.quiz-fields textarea{width:100%;padding:13px;border:1px solid #ded8cf;background:#fff;color:#333;font:inherit;letter-spacing:normal;border-radius:0}
-    .quiz-fields textarea{resize:vertical;min-height:90px}
-    .quiz-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:8px 0 18px}
-    .quiz-options label{display:flex;align-items:flex-start;gap:10px;padding:12px 14px;border:1px solid #ded8cf;background:#fff;cursor:pointer;font-size:13px;color:#3a342e;line-height:1.5;transition:.2s}
-    .quiz-options label:hover{border-color:var(--gold);background:#faf7f1}
-    .quiz-options input{accent-color:var(--gold);margin-top:2px;flex-shrink:0}
-    .quiz-options label:has(input:checked){border-color:var(--gold);background:#faf7f1;box-shadow:inset 0 0 0 1px var(--gold)}
-    .quiz-nav{display:flex;justify-content:space-between;gap:14px;margin-top:28px;flex-wrap:wrap}
-    .quiz-nav button{cursor:pointer}
-    .quiz-btn-back{background:transparent;border:1px solid var(--line);color:var(--ink);padding:13px 22px;font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
-    .quiz-btn-back:hover{border-color:var(--ink)}
-    .quiz-btn-next{background:var(--gold);border:1px solid var(--gold);color:var(--ink);padding:13px 26px;font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
-    .quiz-btn-next:hover{background:#dfc18b;border-color:#dfc18b}
-    .quiz-btn-next:disabled,.quiz-btn-back:disabled{opacity:.4;cursor:not-allowed;transform:none}
-    .quiz-summary{background:#fff;padding:clamp(22px,4vw,42px);box-shadow:0 18px 55px rgba(42,35,28,.07)}
-    .quiz-summary h3{font:clamp(24px,3vw,34px)/1.2 'Playfair Display',serif;font-weight:500;margin:0 0 18px}
-    .quiz-summary pre{white-space:pre-wrap;font:13px/1.7 'DM Sans',sans-serif;color:#3a342e;background:#faf7f1;border:1px solid #e8e1d8;padding:20px;border-radius:0;max-height:360px;overflow:auto;margin:0 0 22px}
-    .quiz-actions{display:flex;gap:12px;flex-wrap:wrap}
-    .quiz-actions .btn{cursor:pointer;border:0}
-    .quiz-note{font-size:12px;color:var(--muted);line-height:1.7;margin:16px 0 0}
-    .quiz-error{color:#a23b2a;font-size:12px;margin-top:10px;display:none}
-    .quiz-error.show{display:block}
-
-    /* CTA FINAL */
-    .contact{background:var(--ink);color:#fff}
-    .contact-inner{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
-    .contact h2{font:clamp(34px,4.2vw,54px)/1.15 'Playfair Display',serif;font-weight:500;margin:18px 0}
-    .contact p{color:rgba(255,255,255,.66);line-height:1.85;font-size:14px}
-    .contact-details{margin-top:26px;display:grid;gap:14px;color:#e6d5b7;font-size:14px}
-    .contact-box{border:1px solid rgba(199,166,106,.45);padding:38px}
-    .contact-box h3{font:28px 'Playfair Display',serif;font-weight:500;margin:0 0 12px}
-    .contact-box p{color:rgba(255,255,255,.66);font-size:13px;line-height:1.75}
-    .contact-box .btn{margin-top:14px}
-
-    .footer{background:#100f0d;color:rgba(255,255,255,.55);padding:23px 0;font-size:11px}
-    .footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-    .whatsapp{position:fixed;z-index:10;right:22px;bottom:22px;background:#238b59;color:#fff;border-radius:50px;padding:14px 19px;font-size:12px;font-weight:700;box-shadow:0 7px 25px #0003}.whatsapp:hover{background:#1c744a}
-    .back{display:inline-flex;align-items:center;gap:8px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#e3d1ad;margin-top:18px}
-
-    @media(max-width:900px){
-      .intro,.contact-inner{grid-template-columns:1fr;gap:45px}
-      .celebration-grid,.sig-grid{grid-template-columns:1fr 1fr}
-      .spaces-grid{grid-template-columns:1fr 1fr}
-      .gallery-grid{grid-template-columns:1fr 1fr;grid-auto-rows:180px}
-      .intro-art{min-height:340px;margin-right:18px}
+    :root {
+      --charcoal: #1b1915;
+      --charcoal-deep: #14120f;
+      --cream-bar: #f5ebd8;
+      --cream-bg: #faf7f2;
+      --cream-alt: #f2ebe0;
+      --gold: #c5a869;
+      --gold-hover: #d4ba82;
+      --gold-soft: #e3c891;
+      --muted: #6c655c;
+      --white: #ffffff;
+      --line: rgba(27, 25, 21, 0.12);
+      --line-gold: rgba(197, 168, 105, 0.35);
+      --danger: #9f3327;
     }
-    @media(max-width:800px){.links{display:none}.nav{height:76px}.hero{min-height:680px;height:88vh;background-position:58% center}.hero-content{padding-top:45px}.hero-note{right:22px}}
-    @media(max-width:700px){
-      .quiz-fields,.quiz-options{grid-template-columns:1fr}
-      .quiz{padding:78px 0}
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--cream-bg);
+      color: var(--charcoal);
+      font-family: 'DM Sans', sans-serif;
+      overflow-x: hidden;
     }
-    @media(max-width:600px){
-      .celebration-grid,.sig-grid,.spaces-grid{grid-template-columns:1fr}
-      .gallery-grid{grid-template-columns:1fr;grid-auto-rows:220px}
-      .gallery-grid img.wide,.gallery-grid img.tall{grid-column:auto;grid-row:auto}
-      .brand{font-size:20px}.brand img{width:48px;height:48px}
-      section{padding:78px 0}
-      .wrap{width:min(100% - 34px,1160px)}
-      .hero h1{font-size:46px}
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+    .wrap { width: min(1240px, calc(100% - 48px)); margin: 0 auto; }
+
+    /* ===== NAVIGATION ===== */
+    .topbar {
+      position: fixed;
+      z-index: 50;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: var(--charcoal);
+      color: #fff;
+      border-bottom: 1px solid var(--line-gold);
+    }
+    .nav {
+      height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: 'Playfair Display', serif;
+      font-size: 21px;
+      letter-spacing: 0.06em;
+      line-height: 1.08;
+      flex-shrink: 0;
+      text-transform: uppercase;
+    }
+    .brand img {
+      width: 48px;
+      height: 48px;
+      object-fit: contain;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.94);
+    }
+    .brand small {
+      display: block;
+      font: 9px 'DM Sans', sans-serif;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin-top: 5px;
+      color: var(--gold-soft);
+    }
+    .links {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      font-weight: 500;
+    }
+    .links a { opacity: 0.9; transition: color 0.2s; }
+    .links a:hover { color: var(--gold-soft); }
+    .menu-btn {
+      display: none;
+      background: transparent;
+      border: 1px solid rgba(197, 168, 105, 0.55);
+      color: #fff;
+      width: 38px;
+      height: 38px;
+      border-radius: 4px;
+      font-size: 18px;
+      cursor: pointer;
+      align-items: center;
+      justify-content: center;
+    }
+    .mobile-menu {
+      display: none;
+      flex-direction: column;
+      background: var(--charcoal-deep);
+      padding: 18px 24px 24px;
+      gap: 14px;
+      border-top: 1px solid var(--line-gold);
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #fff;
+      padding: 6px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    /* ===== BUTTONS & LABELS ===== */
+    .section-label {
+      color: #9e8145;
+      font-size: 10px;
+      letter-spacing: 0.26em;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 15px 28px;
+      border: 1px solid var(--gold);
+      background: var(--gold);
+      color: var(--charcoal);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      border-radius: 6px;
+      transition: 0.2s;
+      cursor: pointer;
+    }
+    .btn:hover { background: var(--gold-hover); border-color: var(--gold-hover); transform: translateY(-2px); }
+    .btn-outline {
+      background: transparent;
+      color: #fff;
+      border-color: rgba(255, 255, 255, 0.55);
+    }
+    .btn-outline:hover { background: #fff; color: var(--charcoal); border-color: #fff; }
+    .btn-outline-dark {
+      background: transparent;
+      color: var(--charcoal);
+      border: 1px solid var(--charcoal);
+    }
+    .btn-outline-dark:hover { background: var(--charcoal); color: #fff; }
+    .btn-dark {
+      background: var(--charcoal);
+      color: #fff;
+      border-color: var(--charcoal);
+    }
+    .btn-dark:hover { background: #2d2922; border-color: #2d2922; color: #fff; }
+    .btn-sm {
+      padding: 9px 14px;
+      font-size: 10px;
+    }
+
+    /* ===== SPLIT-SCREEN HERO ===== */
+    .hero-split {
+      margin-top: 82px;
+      display: grid;
+      grid-template-columns: 47% 53%;
+      min-height: 590px;
+      background: var(--charcoal);
+      color: #fff;
+    }
+    .hero-left {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 60px 48px 60px max(24px, calc((100vw - 1240px) / 2 + 24px));
+    }
+    .hero-left .eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--gold-soft);
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    .hero-left h1 {
+      font: clamp(38px, 4.6vw, 60px)/1.1 'Playfair Display', serif;
+      font-weight: 400;
+      margin: 0 0 22px;
+      color: #fff;
+    }
+    .hero-left p.lead {
+      font-size: 15px;
+      line-height: 1.75;
+      color: rgba(255, 255, 255, 0.85);
+      max-width: 450px;
+      margin: 0 0 32px;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .hero-right {
+      position: relative;
+      min-height: 480px;
+      background: url('https://images.unsplash.com/photo-1587271636175-90d58cdad9c4?auto=format&fit=crop&w=1800&q=85') center/cover no-repeat;
+    }
+
+    /* ===== CREAM TRUST BAR ===== */
+    .trust-bar {
+      background: var(--cream-bar);
+      color: var(--charcoal);
+      border-top: 1px solid rgba(197, 168, 105, 0.4);
+      border-bottom: 1px solid rgba(197, 168, 105, 0.4);
+      padding: 20px 0;
+    }
+    .trust-items {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+    .trust-sep { color: var(--gold); font-weight: 400; }
+
+    /* ===== SECTIONS ===== */
+    section { padding: 92px 0; }
+    .section-heading {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 48px;
+    }
+    .section-heading h2 {
+      font: clamp(32px, 4vw, 48px)/1.14 'Playfair Display', serif;
+      font-weight: 500;
+      margin: 12px 0 14px;
+    }
+    .section-heading p {
+      color: var(--muted);
+      line-height: 1.8;
+      font-size: 15px;
+      margin: 0;
+    }
+
+    /* ===== INTRO ===== */
+    .intro {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 72px;
+      align-items: center;
+    }
+    .intro h2 {
+      font: clamp(30px, 3.8vw, 44px)/1.16 'Playfair Display', serif;
+      font-weight: 500;
+      margin: 14px 0;
+    }
+    .intro p { color: var(--muted); line-height: 1.85; font-size: 14px; }
+    .intro-art {
+      min-height: 410px;
+      position: relative;
+      background: url('intro.jpg') center/cover no-repeat;
+    }
+    .intro-art:after {
+      content: '';
+      position: absolute;
+      inset: 16px -16px -16px 16px;
+      border: 1px solid var(--gold);
+      z-index: -1;
+    }
+
+    /* ===== CELEBRATION CATEGORIES ===== */
+    .celebrations { background: var(--cream-alt); }
+    .celebration-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+    .celebration-card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .celebration-card .pic {
+      height: 190px;
+      background-size: cover;
+      background-position: center;
+    }
+    .celebration-card .body { padding: 24px 22px 26px; }
+    .celebration-num { font: 22px 'Playfair Display', serif; color: var(--gold); }
+    .celebration-card h3 { font: 22px 'Playfair Display', serif; font-weight: 500; margin: 10px 0 8px; }
+    .celebration-card p { color: var(--muted); font-size: 13px; line-height: 1.7; margin: 0; }
+
+    /* ===== CATALOG / SPACES ===== */
+    .catalog { background: var(--charcoal); color: #fff; }
+    .catalog .section-heading h2 { color: #fff; }
+    .catalog .section-heading p { color: rgba(255, 255, 255, 0.72); }
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    .catalog-card {
+      border: 1px solid var(--line-gold);
+      padding: 30px 28px;
+      background: rgba(255, 255, 255, 0.02);
+      border-radius: 4px;
+    }
+    .catalog-card h3 {
+      font: 24px 'Playfair Display', serif;
+      font-weight: 500;
+      margin: 8px 0 14px;
+      color: var(--gold-soft);
+    }
+    .catalog-card ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 9px;
+    }
+    .catalog-card li {
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.82);
+      display: flex;
+      gap: 10px;
+      line-height: 1.5;
+    }
+    .catalog-card li strong {
+      color: var(--gold);
+      font-size: 12px;
+      letter-spacing: 0.05em;
+      min-width: 44px;
+    }
+
+    /* ===== MULTI-CELEBRATION FORM ===== */
+    .builder-section { background: var(--cream-alt); }
+    .builder-wrap { max-width: 1000px; margin: 0 auto; }
+    .builder-box {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      padding: clamp(24px, 4vw, 44px);
+      box-shadow: 0 18px 50px rgba(27, 25, 21, 0.06);
+    }
+    .block-title {
+      font: 24px/1.25 'Playfair Display', serif;
+      font-weight: 500;
+      margin: 0 0 6px;
+      color: var(--charcoal);
+    }
+    .block-sub {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0 0 22px;
+      line-height: 1.6;
+    }
+    .divider {
+      border: 0;
+      border-top: 1px solid var(--line);
+      margin: 34px 0;
+    }
+
+    /* Celebration item card */
+    .celebration-list { display: grid; gap: 22px; margin-bottom: 20px; }
+    .cel-item {
+      border: 1px solid rgba(197, 168, 105, 0.55);
+      background: var(--cream-bg);
+      border-radius: 6px;
+      padding: 24px;
+    }
+    .cel-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+    }
+    .cel-head h4 {
+      font: 20px 'Playfair Display', serif;
+      margin: 0;
+      color: var(--charcoal);
+    }
+    .btn-remove {
+      background: transparent;
+      border: 1px solid rgba(159, 51, 39, 0.45);
+      color: var(--danger);
+      padding: 6px 12px;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .btn-remove:hover { background: var(--danger); color: #fff; }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    .form-grid .full { grid-column: 1 / -1; }
+    .form-grid label {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #464038;
+    }
+    .form-grid input,
+    .form-grid select,
+    .form-grid textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #d5cec2;
+      background: #fff;
+      color: var(--charcoal);
+      font: 14px 'DM Sans', sans-serif;
+      border-radius: 4px;
+    }
+    .form-grid textarea { min-height: 82px; resize: vertical; }
+
+    .area-group { margin-top: 18px; }
+    .area-group-title {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #9e8145;
+      margin: 14px 0 8px;
+    }
+    .check-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      background: #fff;
+      border: 1px solid #ded7cb;
+      border-radius: 4px;
+      padding: 9px 12px;
+      font-size: 12px;
+      color: var(--charcoal);
+      cursor: pointer;
+      line-height: 1.4;
+    }
+    .check-item:hover { border-color: var(--gold); }
+    .check-item input { accent-color: var(--gold); margin-top: 2px; flex-shrink: 0; }
+    .check-item strong { color: #8c6e32; margin-right: 4px; }
+
+    /* Summary Box */
+    .summary-box {
+      display: none;
+      margin-top: 28px;
+      background: var(--cream-bg);
+      border: 1px solid var(--gold);
+      border-radius: 6px;
+      padding: 28px;
+    }
+    .summary-box.open { display: block; }
+    .summary-box h3 {
+      font: 26px 'Playfair Display', serif;
+      margin: 0 0 12px;
+    }
+    .summary-pre {
+      white-space: pre-wrap;
+      font: 13px/1.65 'DM Sans', sans-serif;
+      color: var(--charcoal);
+      background: #fff;
+      border: 1px solid var(--line);
+      padding: 20px;
+      max-height: 420px;
+      overflow-y: auto;
+      border-radius: 4px;
+      margin: 0 0 20px;
+    }
+    .summary-actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .form-note {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 14px;
+      line-height: 1.6;
+    }
+
+    /* ===== CONTACT & FOOTER ===== */
+    .contact { background: var(--charcoal); color: #fff; }
+    .contact-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+    .contact h2 { font: clamp(30px, 3.8vw, 46px)/1.15 'Playfair Display', serif; font-weight: 500; margin: 14px 0; }
+    .contact p { color: rgba(255, 255, 255, 0.72); line-height: 1.8; font-size: 14px; }
+    .contact-details { margin-top: 22px; display: grid; gap: 10px; color: var(--gold-soft); font-size: 14px; }
+    .contact-box {
+      border: 1px solid var(--line-gold);
+      padding: 36px;
+      border-radius: 4px;
+      background: rgba(255, 255, 255, 0.02);
+    }
+    .contact-box h3 { font: 26px 'Playfair Display', serif; font-weight: 500; margin: 0 0 12px; }
+    .footer {
+      background: var(--charcoal-deep);
+      color: rgba(255, 255, 255, 0.55);
+      padding: 24px 0;
+      font-size: 11px;
+    }
+    .footer-inner { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    .whatsapp {
+      position: fixed;
+      z-index: 40;
+      right: 22px;
+      bottom: 22px;
+      background: #238b59;
+      color: #fff;
+      border-radius: 50px;
+      padding: 13px 20px;
+      font-size: 12px;
+      font-weight: 700;
+      box-shadow: 0 7px 25px rgba(0, 0, 0, 0.25);
+    }
+    .whatsapp:hover { background: #1c744a; }
+
+    @media (max-width: 1024px) {
+      .hero-split { grid-template-columns: 1fr; }
+      .hero-left { padding: 54px 32px; }
+      .hero-right { min-height: 380px; }
+      .celebration-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 840px) {
+      .links { display: none; }
+      .menu-btn { display: inline-flex; }
+      .nav { height: 74px; }
+      .hero-split { margin-top: 74px; }
+      .intro, .catalog-grid, .contact-inner { grid-template-columns: 1fr; gap: 36px; }
+      .intro-art { min-height: 320px; margin-right: 16px; }
+      .check-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 600px) {
+      .wrap { width: min(100% - 32px, 1240px); }
+      section { padding: 70px 0; }
+      .celebration-grid, .form-grid { grid-template-columns: 1fr; }
+      .trust-items { flex-direction: column; align-items: flex-start; gap: 8px; }
+      .trust-sep { display: none; }
+      .brand { font-size: 17px; }
+      .brand img { width: 42px; height: 42px; }
     }
   </style>
 </head>
 
 <body>
+  <!-- NAVIGATION -->
   <header class="topbar">
     <div class="wrap nav">
-      <a class="brand" href="index.html"><img src="GBE.webp" alt="Gabriela Bueno Events logo"><span>Gabriela Bueno<small>Events · Planning · Design</small></span></a>
+      <a class="brand" href="index.html">
+        <img src="GBE.webp" alt="Gabriela Bueno Events logo">
+        <span>Gabriela Bueno<small>Event Production Agency</small></span>
+      </a>
       <nav class="links" aria-label="Main navigation">
-        <a href="index.html" data-i18n="navHome">Inicio</a>
-        <a href="#celebrations" data-i18n="navCelebrations">Celebraciones</a>
-        <a href="#gallery" data-i18n="navGallery">Galería</a>
-        <a href="#services" data-i18n="navServices">Servicios</a>
-        <a href="#design" data-i18n="navDesign">Diseñar</a>
-        <a href="#contact" data-i18n="navContact">Contacto</a>
+        <a href="index.html">Home</a>
+        <a href="#celebrations">Celebrations</a>
+        <a href="#catalog">Decor Catalog</a>
+        <a href="#design">Design Your Celebration</a>
+        <a href="#contact">Contact</a>
       </nav>
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle menu">☰</button>
     </div>
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+      <a href="index.html">Home</a>
+      <a href="#celebrations">Celebrations</a>
+      <a href="#catalog">Decor Catalog</a>
+      <a href="#design">Design Your Celebration</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </header>
 
   <main>
-    <!-- HERO -->
-    <section class="hero" id="home">
-      <div class="wrap hero-content">
-        <div class="eyebrow" data-i18n="heroEyebrow">Florida · Celebraciones indias con alma</div>
-        <h1 data-i18n="heroTitle">Tradiciones que<br>brillan con estilo.</h1>
-        <p data-i18n="heroText">Mehndi, Haldi, Sangeet, boda y recepción: diseñamos cada celebración respetando tus tradiciones y elevando cada detalle con elegancia contemporánea.</p>
-        <div class="actions">
-          <a class="btn" href="#design" data-i18n="heroCta">Diseña tu celebración</a>
-          <a class="btn btn-outline" href="#gallery" data-i18n="heroMore">Ver galería</a>
+    <!-- SPLIT-SCREEN HERO -->
+    <section class="hero-split" id="home" style="padding: 0;">
+      <div class="hero-left">
+        <div class="eyebrow">Florida · Multicultural Production</div>
+        <h1>South Asian<br>Weddings &<br>Celebrations.</h1>
+        <p class="lead">Full-service production for your wedding journey, from the first celebration to the final reception. Every tradition honored with modern elegance.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#design">Design your celebration</a>
+          <a class="btn btn-outline" href="#catalog">View decor catalog</a>
         </div>
       </div>
-      <div class="wrap hero-note" data-i18n="heroNote">Diseñado con intención · Celebrado con amor</div>
+      <div class="hero-right" role="img" aria-label="South Asian wedding celebration"></div>
     </section>
+
+    <!-- CREAM TRUST BAR -->
+    <div class="trust-bar">
+      <div class="wrap trust-items">
+        <span>16 Years of Experience</span>
+        <span class="trust-sep">|</span>
+        <span>500+ Events Produced</span>
+        <span class="trust-sep">|</span>
+        <span>Multi-Day Event Production</span>
+      </div>
+    </div>
 
     <!-- INTRO -->
-    <section id="about">
+    <section>
       <div class="wrap intro">
         <div>
-          <div class="section-label" data-i18n="aboutLabel">16 años de experiencia multicultural</div>
-          <h2 data-i18n="aboutTitle">Una celebración india merece una planificación extraordinaria.</h2>
-          <p data-i18n="aboutText">Con base en Florida, Gabriela Bueno Events transforma tus tradiciones en celebraciones memorables. Diseñamos y coordinamos bodas indias, Mehndi, Haldi, Sangeet, recepciones y eventos multiculturales, cuidando cada detalle para que disfrutes cada momento.</p>
-          <p data-i18n="aboutText2">Cuéntanos qué imaginas y empecemos a darle forma.</p>
-          <a class="btn" href="#design" data-i18n="aboutCta">Hablemos</a>
+          <div class="section-label">Experience & Respect</div>
+          <h2>Every family celebrates in its own unique way.</h2>
+          <p>Gabriela Bueno Event Production Agency brings full-service planning, design, and production to South Asian weddings and multicultural celebrations across Florida—including production experience with Indian families and the Knanaya community.</p>
+          <p>We produce events at hotels, banquet halls, community centers, and private venues. Tell us which traditions, ceremonies, and spaces matter most to your family, and we will build a tailored proposal.</p>
+          <a class="btn" href="#design" style="margin-top: 10px;">Start your custom request</a>
         </div>
-        <div class="intro-art" role="img" aria-label="Indian wedding ceremony mandap"></div>
+        <div class="intro-art" role="img" aria-label="South Asian ceremony decor"></div>
       </div>
     </section>
 
-    <!-- CELEBRACIONES -->
+    <!-- CELEBRATIONS -->
     <section class="celebrations" id="celebrations">
       <div class="wrap">
         <div class="section-heading">
-          <div class="section-label" data-i18n="celebrationsLabel">Cada ritual, su momento</div>
-          <h2 data-i18n="celebrationsTitle">Las celebraciones que diseñamos.</h2>
-          <p data-i18n="celebrationsIntro">Cada evento puede decorarse de forma independiente o diseñarse como parte de un tema coordinado.</p>
+          <div class="section-label">From First Celebration to Reception</div>
+          <h2>Events we produce.</h2>
+          <p>Select one celebration or coordinate multiple events under one cohesive production team.</p>
         </div>
         <div class="celebration-grid">
           <article class="celebration-card">
-            <div class="pic" style="background-image:url('https://images.unsplash.com/photo-1595407753234-0882f1e77954?auto=format&fit=crop&w=900&q=80')"></div>
-            <div class="body"><div class="celebration-number">01</div><h3 data-i18n="c1Title">Mehndi</h3><p data-i18n="c1Text">Colores cálidos, flores, telas y rincones fotografiables para una tarde íntima y llena de detalles.</p></div>
+            <div class="pic" style="background-image:url('Bueno.jpg')"></div>
+            <div class="body">
+              <div class="celebration-num">01</div>
+              <h3>Engagements</h3>
+              <p>Engagement parties and intimate family gatherings designed with warm styling and attention to detail.</p>
+            </div>
           </article>
           <article class="celebration-card">
-            <div class="pic" style="background-image:url('https://images.unsplash.com/photo-1610173827002-62c0f6a8d6c4?auto=format&fit=crop&w=900&q=80')"></div>
-            <div class="body"><div class="celebration-number">02</div><h3 data-i18n="c2Title">Haldi</h3><p data-i18n="c2Text">Amarillos, naranjas y marigolds: una ceremonia luminosa con texturas, asientos y ambientación.</p></div>
+            <div class="pic" style="background-image:url('prewed.jpg')"></div>
+            <div class="body">
+              <div class="celebration-num">02</div>
+              <h3>Pre-Wedding Events</h3>
+              <p>Mehndi, Haldi, Sangeet, and cultural pre-wedding ceremonies tailored to your family's traditions.</p>
+            </div>
           </article>
           <article class="celebration-card">
-            <div class="pic" style="background-image:url('https://images.unsplash.com/photo-1604608672516-f1b9b1a0a1c5?auto=format&fit=crop&w=900&q=80')"></div>
-            <div class="body"><div class="celebration-number">03</div><h3 data-i18n="c3Title">Sangeet</h3><p data-i18n="c3Text">Escenario, iluminación y pista de baile para una noche llena de música, coreografías y energía.</p></div>
+            <div class="pic" style="background-image:url('wed.jpg')"></div>
+            <div class="body">
+              <div class="celebration-num">03</div>
+              <h3>Wedding Ceremonies</h3>
+              <p>Coordinated ceremony production honoring specific cultural and religious requirements with elegance.</p>
+            </div>
           </article>
           <article class="celebration-card">
-            <div class="pic" style="background-image:url('https://images.unsplash.com/photo-1587271636175-90d58cdad9c4?auto=format&fit=crop&w=900&q=80')"></div>
-            <div class="body"><div class="celebration-number">04</div><h3 data-i18n="c4Title">Boda india</h3><p data-i18n="c4Text">Mandap, alfombras, flores y paletas coordinadas para una ceremonia tradicional con acabado elegante.</p></div>
-          </article>
-          <article class="celebration-card">
-            <div class="pic" style="background-image:url('https://images.unsplash.com/photo-1600713307212-7a4e2b6f2b9c?auto=format&fit=crop&w=900&q=80')"></div>
-            <div class="body"><div class="celebration-number">05</div><h3 data-i18n="c5Title">Recepción</h3><p data-i18n="c5Text">Draping de techo, escenario, mesas y centros de mesa para un cierre de lujo y celebraciones.</p></div>
-          </article>
-          <article class="celebration-card">
-            <div class="pic" style="background-image:url('https://images.unsplash.com/photo-1544126592-807ade215a0b?auto=format&fit=crop&w=900&q=80')"></div>
-            <div class="body"><div class="celebration-number">06</div><h3 data-i18n="c6Title">Eventos multiculturales</h3><p data-i18n="c6Text">Baby showers, cumpleaños y celebraciones que mezclan dos culturas con respeto y armonía.</p></div>
+            <div class="pic" style="background-image:url('recep.jpg')"></div>
+            <div class="body">
+              <div class="celebration-num">04</div>
+              <h3>Receptions & Multi-Day</h3>
+              <p>Grand receptions and multi-day programs managed with full design, logistics, and on-site execution.</p>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- GALERÍA -->
-    <section class="gallery" id="gallery">
+    <!-- DECOR CATALOG -->
+    <section class="catalog" id="catalog">
       <div class="wrap">
         <div class="section-heading">
-          <div class="section-label" data-i18n="galleryLabel">Inspiración</div>
-          <h2 data-i18n="galleryTitle">Momentos que se quedan.</h2>
-          <p data-i18n="galleryText">Una selección de inspiración para bodas y celebraciones indias.</p>
+          <div class="section-label" style="color: var(--gold-soft);">Four Spaces, One Experience</div>
+          <h2>Event Design Catalog.</h2>
+          <p>Choose only the spaces and decorative elements you need for each celebration. Every selection is flexible.</p>
         </div>
-        <div class="gallery-grid">
-          <img class="tall" src="https://images.unsplash.com/photo-1587271636175-90d58cdad9c4?auto=format&fit=crop&w=900&q=80" alt="Boda india: pareja con vestimenta tradicional">
-          <img class="wide" src="https://images.unsplash.com/photo-1600713307212-7a4e2b6f2b9c?auto=format&fit=crop&w=1400&q=80" alt="Decoración de boda india con flores y telas">
-          <img src="https://images.unsplash.com/photo-1604608672516-f1b9b1a0a1c5?auto=format&fit=crop&w=900&q=80" alt="Sangeet: escenario y baile">
-          <img src="https://images.unsplash.com/photo-1595407753234-0882f1e77954?auto=format&fit=crop&w=900&q=80" alt="Mehndi: manos con henna">
-          <img class="wide" src="https://images.unsplash.com/photo-1610173827002-62c0f6a8d6c4?auto=format&fit=crop&w=1400&q=80" alt="Haldi: ceremonia con marigolds">
-          <img src="https://images.unsplash.com/photo-1621784563330-caee0b138a00?auto=format&fit=crop&w=900&q=80" alt="Centros de mesa indios">
-          <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&w=900&q=80" alt="Pareja india en ceremonia">
-          <img class="tall" src="https://images.unsplash.com/photo-1617214873337-4a3c0c8e8b2e?auto=format&fit=crop&w=900&q=80" alt="Detalles de boda india">
+        <div class="catalog-grid">
+          <div class="catalog-card">
+            <div class="section-label" style="color: var(--gold-soft);">Area 01</div>
+            <h3>Main Ballroom (MB)</h3>
+            <ul>
+              <li><strong>MB01</strong><span>Ceiling Draping</span></li>
+              <li><strong>MB02</strong><span>Stage Skirting & Floral Styling</span></li>
+              <li><strong>MB03</strong><span>Table Linens</span></li>
+              <li><strong>MB04</strong><span>Centerpieces</span></li>
+              <li><strong>MB05</strong><span>Chair Covers</span></li>
+              <li><strong>MB06</strong><span>Chair Sashes</span></li>
+              <li><strong>MB07</strong><span>Interior Entry & Wall Draping</span></li>
+            </ul>
+          </div>
+          <div class="catalog-card">
+            <div class="section-label" style="color: var(--gold-soft);">Area 02</div>
+            <h3>Lobby & Welcome (WE)</h3>
+            <ul>
+              <li><strong>WE01</strong><span>Lobby Entry Draping</span></li>
+              <li><strong>WE02</strong><span>Lobby Decorative Styling</span></li>
+              <li><strong>WE03</strong><span>Welcome Display</span></li>
+              <li><strong>WE04</strong><span>Decorative Fountain</span></li>
+            </ul>
+          </div>
+          <div class="catalog-card">
+            <div class="section-label" style="color: var(--gold-soft);">Area 03</div>
+            <h3>Connecting Tunnel (TE)</h3>
+            <ul>
+              <li><strong>TE01</strong><span>Decorative Tunnel</span></li>
+              <li><strong>TE02</strong><span>Themed Tunnel Enhancements</span></li>
+            </ul>
+          </div>
+          <div class="catalog-card">
+            <div class="section-label" style="color: var(--gold-soft);">Area 04</div>
+            <h3>Gym & Cocktail Area (CS)</h3>
+            <ul>
+              <li><strong>CS01</strong><span>Gym Perimeter Wall Draping</span></li>
+              <li><strong>CS02</strong><span>Cocktail Table Styling</span></li>
+              <li><strong>CS03</strong><span>Bar Decorative Styling</span></li>
+              <li><strong>CS04</strong><span>Themed Decorative Installations</span></li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- SIGNATURE SERVICES -->
-    <section class="signature" id="services">
-      <div class="wrap">
+    <!-- MULTI-CELEBRATION INTERACTIVE FORM -->
+    <section class="builder-section" id="design">
+      <div class="wrap builder-wrap">
         <div class="section-heading">
-          <div class="section-label" data-i18n="servicesLabel">Qué hacemos</div>
-          <h2 data-i18n="servicesTitle">Servicios signature.</h2>
-          <p data-i18n="servicesIntro">Elementos que podemos incorporar a tu celebración, personalizados según tu tema y paleta.</p>
-        </div>
-        <div class="sig-grid">
-          <article class="sig-card"><div class="sig-code">MB01</div><h3 data-i18n="sig1">Draping de techo</h3><p data-i18n="sig1d">Paneles de tela suspendidos con luces integradas para transformar el salón principal.</p></article>
-          <article class="sig-card"><div class="sig-code">MB02</div><h3 data-i18n="sig2">Escenario y flores</h3><p data-i18n="sig2d">Faldón de escenario con arreglos florales continuos y detalles temáticos.</p></article>
-          <article class="sig-card"><div class="sig-code">MB03</div><h3 data-i18n="sig3">Mantelería</h3><p data-i18n="sig3d">Combinación de al menos tres colores o texturas dentro de tu paleta para dar dimensión.</p></article>
-          <article class="sig-card"><div class="sig-code">MB04</div><h3 data-i18n="sig4">Centros de mesa</h3><p data-i18n="sig4d">Diseños a distintas alturas para crear profundidad y mantener una atmósfera cohesiva.</p></article>
-          <article class="sig-card"><div class="sig-code">MB05 · MB06</div><h3 data-i18n="sig5">Sillas y lazos</h3><p data-i18n="sig5d">Fundas universales y lazos decorativos para coordinar con tu paleta y el draping.</p></article>
-          <article class="sig-card"><div class="sig-code">WE · TE · CS</div><h3 data-i18n="sig6">Lobby, túnel y cóctel</h3><p data-i18n="sig6d">Draping de entrada, arcos iluminados, estilismo de bar e instalaciones temáticas.</p></article>
-        </div>
-        <p class="sig-note" data-i18n="sigNote">Nota de venue: como se muestra en nuestras fotos, los paneles de tela no van de pared a pared. El tratamiento del techo se instala usando la estructura existente del venue, creando un efecto suspendido elegante en lugar de cobertura total.</p>
-      </div>
-    </section>
-
-    <!-- SPACES -->
-    <section id="spaces">
-      <div class="wrap">
-        <div class="section-heading">
-          <div class="section-label" data-i18n="spacesLabel">Experiencia del invitado</div>
-          <h2 data-i18n="spacesTitle">Cuatro espacios, una celebración.</h2>
-          <p data-i18n="spacesIntro">Cada área puede decorarse de forma independiente o diseñarse como parte de un tema coordinado.</p>
-        </div>
-        <div class="spaces-grid">
-          <div class="space-card"><div class="space-num">01</div><h3 data-i18n="sp1">Salón principal</h3><p data-i18n="sp1d">Draping de techo, decoración de escenario, estilismo de mesas, fundas de sillas y draping de entrada interior.</p></div>
-          <div class="space-card"><div class="space-num">02</div><h3 data-i18n="sp2">Lobby y bienvenida</h3><p data-i18n="sp2d">Decoración de entrada, displays de bienvenida personalizados e instalaciones decorativas.</p></div>
-          <div class="space-card"><div class="space-num">03</div><h3 data-i18n="sp3">Túnel conector</h3><p data-i18n="sp3d">Arcos decorativos y pasajes iluminados que conectan los espacios del evento.</p></div>
-          <div class="space-card"><div class="space-num">04</div><h3 data-i18n="sp4">Gym y área de cóctel</h3><p data-i18n="sp4d">Draping de paredes, mesas de cóctel, decoración de bar e instalaciones temáticas.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FORMULARIO INTERACTIVO -->
-    <section class="quiz" id="design">
-      <div class="wrap quiz-wrap">
-        <div class="section-heading">
-          <div class="section-label" data-i18n="quizLabel">Diseñemos tu celebración</div>
-          <h2 data-i18n="quizTitle">Cuéntanos sobre tu evento.</h2>
-          <p data-i18n="quizIntro">Responde unas preguntas rápidas y prepararemos un resumen listo para enviarnos por WhatsApp o email. Así podremos entender tu celebración desde el primer contacto.</p>
+          <div class="section-label">Design Your Celebration</div>
+          <h2>Build your custom event request.</h2>
+          <p>Add one or multiple celebrations to a single inquiry. Review your complete summary before sending it via WhatsApp or email.</p>
         </div>
 
-        <div class="quiz-progress" id="quizProgress">
-          <span class="active"></span><span></span><span></span><span></span><span></span><span></span>
-        </div>
+        <form class="builder-box" id="celebrationForm" novalidate>
+          <!-- 1. CELEBRATIONS -->
+          <h3 class="block-title">1. Your Celebrations</h3>
+          <p class="block-sub">Add every event you would like us to quote—each with its own date, duration, spaces, and decor selections.</p>
 
-        <form id="indianQuiz" novalidate>
-          <!-- PASO 1 -->
-          <div class="quiz-step active" data-step="1">
-            <div class="quiz-card">
-              <span class="section-label">Paso 01 / 06</span>
-              <h3 data-i18n="q1Title">¿Qué están celebrando?</h3>
-              <p class="sub" data-i18n="q1Sub">Selecciona el tipo de celebración principal. Si tienen varias, podrás añadirlas en el paso 2.</p>
-              <div class="quiz-options" id="celebrationTypeOptions">
-                <label><input type="checkbox" name="celebrationType" value="Mehndi"><span data-i18n="optMehndi">Mehndi</span></label>
-                <label><input type="checkbox" name="celebrationType" value="Haldi"><span data-i18n="optHaldi">Haldi</span></label>
-                <label><input type="checkbox" name="celebrationType" value="Sangeet"><span data-i18n="optSangeet">Sangeet</span></label>
-                <label><input type="checkbox" name="celebrationType" value="Boda india / Ceremonia"><span data-i18n="optWedding">Boda india / Ceremonia</span></label>
-                <label><input type="checkbox" name="celebrationType" value="Recepción"><span data-i18n="optReception">Recepción</span></label>
-                <label><input type="checkbox" name="celebrationType" value="Engagement / Compromiso"><span data-i18n="optEngagement">Engagement / Compromiso</span></label>
-                <label><input type="checkbox" name="celebrationType" value="Baby shower / Cradle ceremony"><span data-i18n="optBaby">Baby shower / Cradle ceremony</span></label>
-                <label><input type="checkbox" name="celebrationType" value="Cumpleaños"><span data-i18n="optBirthday">Cumpleaños</span></label>
-                <label><input type="checkbox" name="celebrationType" value="Evento multicultural"><span data-i18n="optMulticultural">Evento multicultural</span></label>
-                <label><input type="checkbox" name="celebrationType" value="Otro"><span data-i18n="optOther">Otro</span></label>
-              </div>
-              <div class="quiz-fields full">
-                <label>
-                  <span data-i18n="q1OtherLabel">Si elegiste "Otro", cuéntanos</span>
-                  <input name="celebrationOther" placeholder="Ej. Annaprashan, Mundan, Griha Pravesh...">
-                </label>
-              </div>
-              <p class="quiz-error" id="errStep1" data-i18n="q1Error">Selecciona al menos una celebración para continuar.</p>
-              <div class="quiz-nav">
-                <span></span>
-                <button type="button" class="quiz-btn-next" data-next="2" data-i18n="next">Continuar →</button>
-              </div>
-            </div>
+          <div class="celebration-list" id="celebrationList"></div>
+
+          <button type="button" class="btn btn-outline-dark btn-sm" id="addCelebrationBtn">+ Add another celebration</button>
+
+          <hr class="divider">
+
+          <!-- 2. STYLE, PALETTE & TRADITIONS -->
+          <h3 class="block-title">2. Style, Color Palette & Inspiration</h3>
+          <p class="block-sub">Share your overall vision. Cultural, religious, or family traditions are completely optional.</p>
+
+          <div class="form-grid">
+            <label>
+              <span>Visual Style</span>
+              <select id="styleSelect">
+                <option value="Traditional">Traditional</option>
+                <option value="Modern">Modern</option>
+                <option value="Fusion">Fusion</option>
+                <option value="Elegant / Timeless">Elegant / Timeless</option>
+                <option value="Floral / Romantic">Floral / Romantic</option>
+                <option value="Not sure yet">Not sure yet</option>
+                <option value="Custom">Custom</option>
+              </select>
+            </label>
+            <label>
+              <span>Color Palette</span>
+              <select id="paletteSelect">
+                <option value="Ivory & Gold">Ivory & Gold</option>
+                <option value="Red & Gold">Red & Gold</option>
+                <option value="Blush & Gold">Blush & Gold</option>
+                <option value="Emerald & Gold">Emerald & Gold</option>
+                <option value="White & Silver">White & Silver</option>
+                <option value="Custom">Custom</option>
+              </select>
+            </label>
+            <label class="full" id="customStyleWrap" style="display:none;">
+              <span>Describe your custom style</span>
+              <input type="text" id="customStyleInput" placeholder="e.g., Contemporary minimal with warm candlelight">
+            </label>
+            <label class="full" id="customPaletteWrap" style="display:none;">
+              <span>Describe your custom color palette</span>
+              <input type="text" id="customPaletteInput" placeholder="e.g., Champagne, terracotta, and soft peach">
+            </label>
+            <label class="full">
+              <span>Inspiration Links (Pinterest, Instagram, Google Drive, etc.)</span>
+              <input type="text" id="inspirationLinks" placeholder="https://...">
+            </label>
+            <label class="full">
+              <span>Cultural, Religious, or Family Traditions (Optional)</span>
+              <textarea id="traditionsInput" placeholder="Share any traditions, ceremonies, or special setup requirements you would like us to honor."></textarea>
+            </label>
           </div>
 
-          <!-- PASO 2 -->
-          <div class="quiz-step" data-step="2">
-            <div class="quiz-card">
-              <span class="section-label">Paso 02 / 06</span>
-              <h3 data-i18n="q2Title">Fechas y logística</h3>
-              <p class="sub" data-i18n="q2Sub">Cuéntanos cuándo y dónde será la celebración. Si aún no tienes fecha o venue, no te preocupes: podemos ayudarte a definirlo.</p>
-              <div class="quiz-fields">
-                <label><span data-i18n="q2Date">Fecha principal del evento (aproximada)</span><input type="date" name="eventDate"></label>
-                <label><span data-i18n="q2Duration">Duración estimada</span>
-                  <select name="duration">
-                    <option value="">Selecciona</option>
-                    <option value="Un solo día">Un solo día</option>
-                    <option value="Fin de semana (2-3 días)">Fin de semana (2-3 días)</option>
-                    <option value="Varios días (4+)">Varios días (4+)</option>
-                    <option value="Aún por definir">Aún por definir</option>
-                  </select>
-                </label>
-                <label><span data-i18n="q2Venue">Venue o ciudad (si ya lo tienes)</span><input name="venue" placeholder="Ej. Tampa, FL · Kananayan"></label>
-                <label><span data-i18n="q2Guests">Número estimado de invitados</span><input type="number" name="guests" min="1" placeholder="Ej. 250"></label>
-                <label><span data-i18n="q2Indoor">¿El evento será indoors, outdoors o mixto?</span>
-                  <select name="setting">
-                    <option value="">Selecciona</option>
-                    <option value="Indoor">Indoor</option>
-                    <option value="Outdoor">Outdoor</option>
-                    <option value="Mixto">Mixto</option>
-                    <option value="Aún por definir">Aún por definir</option>
-                  </select>
-                </label>
-                <label><span data-i18n="q2Days">¿Cuántos eventos/celebraciones en total?</span>
-                  <select name="eventCount">
-                    <option value="">Selecciona</option>
-                    <option value="1">1</option>
-                    <option value="2">2</option>
-                    <option value="3">3</option>
-                    <option value="4">4</option>
-                    <option value="5 o más">5 o más</option>
-                  </select>
-                </label>
-              </div>
-              <div class="quiz-nav">
-                <button type="button" class="quiz-btn-back" data-back="1" data-i18n="back">← Atrás</button>
-                <button type="button" class="quiz-btn-next" data-next="3" data-i18n="next">Continuar →</button>
-              </div>
-            </div>
+          <hr class="divider">
+
+          <!-- 3. CONTACT & LOGISTICS -->
+          <h3 class="block-title">3. Contact Details & Budget</h3>
+          <p class="block-sub">Let us know how to reach you so our team can prepare your tailored proposal.</p>
+
+          <div class="form-grid">
+            <label>
+              <span>Full Name *</span>
+              <input type="text" id="clientName" required placeholder="Your full name">
+            </label>
+            <label>
+              <span>Email Address *</span>
+              <input type="email" id="clientEmail" required placeholder="you@example.com">
+            </label>
+            <label>
+              <span>Phone / WhatsApp</span>
+              <input type="tel" id="clientPhone" placeholder="+1 (941) ...">
+            </label>
+            <label>
+              <span>Venue / City (if confirmed)</span>
+              <input type="text" id="clientVenue" placeholder="e.g., Sarasota, Bradenton, Knanaya, Hotel">
+            </label>
+            <label>
+              <span>Estimated Total Guest Count</span>
+              <input type="number" id="totalGuests" min="1" placeholder="e.g., 250">
+            </label>
+            <label>
+              <span>Estimated Budget Range</span>
+              <select id="budgetRange">
+                <option value="To be discussed">To be discussed</option>
+                <option value="Under $10,000">Under $10,000</option>
+                <option value="$10,000 – $25,000">$10,000 – $25,000</option>
+                <option value="$25,000 – $50,000">$25,000 – $50,000</option>
+                <option value="$50,000+">$50,000+</option>
+              </select>
+            </label>
+            <label class="full">
+              <span>Additional Comments</span>
+              <textarea id="extraComments" placeholder="Questions, priorities, or anything else we should know..."></textarea>
+            </label>
           </div>
 
-          <!-- PASO 3 -->
-          <div class="quiz-step" data-step="3">
-            <div class="quiz-card">
-              <span class="section-label">Paso 03 / 06</span>
-              <h3 data-i18n="q3Title">Contexto cultural y tradiciones</h3>
-              <p class="sub" data-i18n="q3Sub">Cada familia celebra de manera única. Cuéntanos qué tradiciones son importantes para ustedes para que podamos honrarlas.</p>
-              <div class="quiz-fields">
-                <label><span data-i18n="q3Region">¿De qué región o estado de India proviene la familia?</span><input name="region" placeholder="Ej. Gujarat, Punjab, Tamil Nadu, Kerala..."></label>
-                <label><span data-i18n="q3Languages">¿Qué idiomas se hablarán en el evento?</span><input name="languages" placeholder="Ej. Hindi, Gujarati, inglés, español"></label>
-              </div>
-              <div class="quiz-options">
-                <label><input type="checkbox" name="traditions" value="Baraat"><span data-i18n="tBaraat">Baraat (procesión del novio)</span></label>
-                <label><input type="checkbox" name="traditions" value="Mandap"><span data-i18n="tMandap">Mandap / altar tradicional</span></label>
-                <label><input type="checkbox" name="traditions" value="Saptapadi / Seven steps"><span data-i18n="tSaptapadi">Saptapadi / Siete pasos</span></label>
-                <label><input type="checkbox" name="traditions" value="Vidaai"><span data-i18n="tVidaai">Vidaai (despedida)</span></label>
-                <label><input type="checkbox" name="traditions" value="Mehndi ceremony"><span data-i18n="tMehndi">Ceremonia de Mehndi</span></label>
-                <label><input type="checkbox" name="traditions" value="Haldi ceremony"><span data-i18n="tHaldi">Ceremonia de Haldi</span></label>
-                <label><input type="checkbox" name="traditions" value="Sangeet performances"><span data-i18n="tSangeet">Performances de Sangeet</span></label>
-                <label><input type="checkbox" name="traditions" value="Religious ceremony (Puja, etc.)"><span data-i18n="tReligious">Ceremonia religiosa (Puja, etc.)</span></label>
-                <label><input type="checkbox" name="traditions" value="Ras-Garba / Dandiya"><span data-i18n="tGarba">Ras-Garba / Dandiya</span></label>
-                <label><input type="checkbox" name="traditions" value="Otro"><span data-i18n="tOther">Otra tradición</span></label>
-              </div>
-              <div class="quiz-fields full">
-                <label><span data-i18n="q3Family">¿Habrá mezcla de dos culturas o tradiciones?</span><textarea name="culturalMix" placeholder="Ej. Familia india + familia hispana, o dos regiones de India..."></textarea></label>
-              </div>
-              <div class="quiz-nav">
-                <button type="button" class="quiz-btn-back" data-back="2" data-i18n="back">← Atrás</button>
-                <button type="button" class="quiz-btn-next" data-next="4" data-i18n="next">Continuar →</button>
-              </div>
-            </div>
+          <div style="margin-top: 28px; display: flex; gap: 14px; flex-wrap: wrap;">
+            <button type="submit" class="btn">Review Summary →</button>
           </div>
 
-          <!-- PASO 4 -->
-          <div class="quiz-step" data-step="4">
-            <div class="quiz-card">
-              <span class="section-label">Paso 04 / 06</span>
-              <h3 data-i18n="q4Title">Estilo y paleta de color</h3>
-              <p class="sub" data-i18n="q4Sub">Ayúdanos a imaginar la atmósfera visual de tu celebración.</p>
-              <div class="quiz-fields">
-                <label><span data-i18n="q4Style">Estilo visual</span>
-                  <select name="style">
-                    <option value="">Selecciona</option>
-                    <option value="Tradicional">Tradicional</option>
-                    <option value="Moderno">Moderno</option>
-                    <option value="Fusión tradicional-moderno">Fusión tradicional-moderno</option>
-                    <option value="Elegante y atemporal">Elegante y atemporal</option>
-                    <option value="Floral y romántico">Floral y romántico</option>
-                    <option value="Real / Maharaja">Real / Maharaja</option>
-                    <option value="Boho / Boho-chic">Boho / Boho-chic</option>
-                    <option value="Minimalista">Minimalista</option>
-                    <option value="Aún no lo sé">Aún no lo sé</option>
-                  </select>
-                </label>
-                <label><span data-i18n="q4Palette">Paleta de color</span>
-                  <select name="palette">
-                    <option value="">Selecciona</option>
-                    <option value="Rojo y dorado">Rojo y dorado</option>
-                    <option value="Marfil y dorado">Marfil y dorado</option>
-                    <option value="Rosa y dorado">Rosa y dorado</option>
-                    <option value="Esmeralda y dorado">Esmeralda y dorado</option>
-                    <option value="Azul real y dorado">Azul real y dorado</option>
-                    <option value="Naranja y marigold">Naranja y marigold</option>
-                    <option value="Blanco y plata">Blanco y plata</option>
-                    <option value="Multicolor vibrante">Multicolor vibrante</option>
-                    <option value="Personalizada / por definir">Personalizada / por definir</option>
-                  </select>
-                </label>
-              </div>
-              <div class="quiz-options">
-                <label><input type="checkbox" name="florals" value="Marigolds"><span data-i18n="fMarigold">Marigolds</span></label>
-                <label><input type="checkbox" name="florals" value="Roses"><span data-i18n="fRoses">Rosas</span></label>
-                <label><input type="checkbox" name="florals" value="Jasmine"><span data-i18n="fJasmine">Jazmín</span></label>
-                <label><input type="checkbox" name="florals" value="Orchids"><span data-i18n="fOrchids">Orquídeas</span></label>
-                <label><input type="checkbox" name="florals" value="Lotus"><span data-i18n="fLotus">Loto</span></label>
-                <label><input type="checkbox" name="florals" value="Greenery / Foliage"><span data-i18n="fGreenery">Follaje / Greenery</span></label>
-                <label><input type="checkbox" name="florals" value="Artificial / Silk"><span data-i18n="fArtificial">Artificial / seda</span></label>
-                <label><input type="checkbox" name="florals" value="A definir con el equipo"><span data-i18n="fTeam">A definir con el equipo</span></label>
-              </div>
-              <div class="quiz-fields full">
-                <label><span data-i18n="q4Inspiration">Link de inspiración (Pinterest, Instagram, etc.)</span><input type="url" name="inspiration" placeholder="https://..."></label>
-              </div>
-              <div class="quiz-nav">
-                <button type="button" class="quiz-btn-back" data-back="3" data-i18n="back">← Atrás</button>
-                <button type="button" class="quiz-btn-next" data-next="5" data-i18n="next">Continuar →</button>
-              </div>
+          <!-- 4. SUMMARY -->
+          <div class="summary-box" id="summaryBox">
+            <h3>Review your request before sending</h3>
+            <pre class="summary-pre" id="summaryText"></pre>
+            <div class="summary-actions">
+              <a class="btn" id="sendWhatsAppBtn" href="#" target="_blank" rel="noopener">Send via WhatsApp ↗</a>
+              <a class="btn btn-dark" id="sendEmailBtn" href="#">Send via Email ↗</a>
             </div>
-          </div>
-
-          <!-- PASO 5 -->
-          <div class="quiz-step" data-step="5">
-            <div class="quiz-card">
-              <span class="section-label">Paso 05 / 06</span>
-              <h3 data-i18n="q5Title">Servicios y presupuesto</h3>
-              <p class="sub" data-i18n="q5Sub">Cuéntanos qué tipo de apoyo buscas y tu rango de presupuesto para orientar nuestra propuesta.</p>
-              <div class="quiz-options">
-                <label><input type="checkbox" name="services" value="Diseño y decoración"><span data-i18n="sDesign">Diseño y decoración</span></label>
-                <label><input type="checkbox" name="services" value="Planificación completa"><span data-i18n="sFullPlanning">Planificación completa</span></label>
-                <label><input type="checkbox" name="services" value="Coordinación del día"><span data-i18n="sDayCoordination">Coordinación del día</span></label>
-                <label><input type="checkbox" name="services" value="Draping de techo"><span data-i18n="sCeiling">Draping de techo</span></label>
-                <label><input type="checkbox" name="services" value="Escenario y flores"><span data-i18n="sStage">Escenario y flores</span></label>
-                <label><input type="checkbox" name="services" value="Mantelería y sillas"><span data-i18n="sLinens">Mantelería y sillas</span></label>
-                <label><input type="checkbox" name="services" value="Centros de mesa"><span data-i18n="sCenterpieces">Centros de mesa</span></label>
-                <label><input type="checkbox" name="services" value="Entrada / lobby / túnel"><span data-i18n="sEntry">Entrada / lobby / túnel</span></label>
-                <label><input type="checkbox" name="services" value="Iluminación"><span data-i18n="sLighting">Iluminación</span></label>
-                <label><input type="checkbox" name="services" value="Catering (coordinación)"><span data-i18n="sCatering">Catering (coordinación)</span></label>
-                <label><input type="checkbox" name="services" value="Entretenimiento / DJ / bailes"><span data-i18n="sEntertainment">Entretenimiento / DJ / bailes</span></label>
-                <label><input type="checkbox" name="services" value="Fotografía / video"><span data-i18n="sPhoto">Fotografía / video</span></label>
-              </div>
-              <div class="quiz-fields">
-                <label><span data-i18n="q5Budget">Presupuesto estimado para decoración y planificación</span>
-                  <select name="budget">
-                    <option value="">Selecciona</option>
-                    <option value="Menos de $5,000">Menos de $5,000</option>
-                    <option value="$5,000 – $10,000">$5,000 – $10,000</option>
-                    <option value="$10,000 – $20,000">$10,000 – $20,000</option>
-                    <option value="$20,000 – $40,000">$20,000 – $40,000</option>
-                    <option value="$40,000 – $70,000">$40,000 – $70,000</option>
-                    <option value="$70,000+">$70,000+</option>
-                    <option value="Prefiero discutirlo">Prefiero discutirlo</option>
-                  </select>
-                </label>
-                <label><span data-i18n="q5Deadline">¿Cuándo necesitas una propuesta?</span>
-                  <select name="proposalDeadline">
-                    <option value="">Selecciona</option>
-                    <option value="Lo antes posible">Lo antes posible</option>
-                    <option value="En 1-2 semanas">En 1-2 semanas</option>
-                    <option value="En 1 mes">En 1 mes</option>
-                    <option value="Sin prisa">Sin prisa</option>
-                  </select>
-                </label>
-              </div>
-              <div class="quiz-fields full">
-                <label><span data-i18n="q5Notes">¿Algo más que debamos saber?</span><textarea name="extraNotes" placeholder="Prioridades, preguntas, solicitudes especiales..."></textarea></label>
-              </div>
-              <div class="quiz-nav">
-                <button type="button" class="quiz-btn-back" data-back="4" data-i18n="back">← Atrás</button>
-                <button type="button" class="quiz-btn-next" data-next="6" data-i18n="next">Continuar →</button>
-              </div>
-            </div>
-          </div>
-
-          <!-- PASO 6 -->
-          <div class="quiz-step" data-step="6">
-            <div class="quiz-card">
-              <span class="section-label">Paso 06 / 06</span>
-              <h3 data-i18n="q6Title">¿Cómo podemos contactarte?</h3>
-              <p class="sub" data-i18n="q6Sub">Con estos datos prepararemos tu resumen y podrás enviarlo por WhatsApp o email.</p>
-              <div class="quiz-fields">
-                <label><span data-i18n="q6Name">Nombre completo *</span><input name="clientName" required autocomplete="name"></label>
-                <label><span data-i18n="q6Email">Correo electrónico *</span><input type="email" name="clientEmail" required autocomplete="email"></label>
-                <label><span data-i18n="q6Phone">Teléfono / WhatsApp</span><input name="clientPhone" autocomplete="tel" placeholder="+1 ..."></label>
-                <label><span data-i18n="q6Preferred">¿Cómo prefieres que te contactemos?</span>
-                  <select name="preferredContact">
-                    <option value="">Selecciona</option>
-                    <option value="WhatsApp">WhatsApp</option>
-                    <option value="Llamada telefónica">Llamada telefónica</option>
-                    <option value="Email">Email</option>
-                    <option value="Videollamada">Videollamada</option>
-                  </select>
-                </label>
-                <label><span data-i18n="q6BestTime">Mejor horario para contactarte</span>
-                  <select name="bestTime">
-                    <option value="">Selecciona</option>
-                    <option value="Mañana (9am-12pm)">Mañana (9am-12pm)</option>
-                    <option value="Tarde (12pm-5pm)">Tarde (12pm-5pm)</option>
-                    <option value="Noche (5pm-8pm)">Noche (5pm-8pm)</option>
-                    <option value="Cualquier horario">Cualquier horario</option>
-                  </select>
-                </label>
-                <label><span data-i18n="q6Referral">¿Cómo nos conociste?</span>
-                  <select name="referral">
-                    <option value="">Selecciona</option>
-                    <option value="Instagram">Instagram</option>
-                    <option value="Facebook">Facebook</option>
-                    <option value="TikTok">TikTok</option>
-                    <option value="Recomendación">Recomendación</option>
-                    <option value="Búsqueda en Google">Búsqueda en Google</option>
-                    <option value="Otro">Otro</option>
-                  </select>
-                </label>
-              </div>
-              <p class="quiz-error" id="errStep6" data-i18n="q6Error">Por favor completa tu nombre y correo electrónico.</p>
-              <div class="quiz-nav">
-                <button type="button" class="quiz-btn-back" data-back="5" data-i18n="back">← Atrás</button>
-                <button type="submit" class="quiz-btn-next" data-i18n="submit">Ver resumen →</button>
-              </div>
-            </div>
-          </div>
-
-          <!-- PASO 7: RESUMEN -->
-          <div class="quiz-step" data-step="7">
-            <div class="quiz-summary">
-              <span class="section-label">Resumen</span>
-              <h3 data-i18n="summaryTitle">Revisa tu solicitud antes de enviarla.</h3>
-              <pre id="quizSummaryText"></pre>
-              <div class="quiz-actions">
-                <a class="btn" id="sendWhatsApp" href="#" target="_blank" rel="noopener" data-i18n="sendWA">Enviar por WhatsApp ↗</a>
-                <a class="btn btn-outline" id="sendEmail" href="#" style="border-color:var(--ink);color:var(--ink)" data-i18n="sendEmail">Enviar por email ↗</a>
-                <button type="button" class="quiz-btn-back" data-back="6" data-i18n="edit">← Editar</button>
-              </div>
-              <p class="quiz-note" data-i18n="summaryNote">Tu mensaje solo se enviará cuando confirmes en WhatsApp o en tu app de correo. No guardamos tus datos en ningún servidor.</p>
-            </div>
+            <p class="form-note">Your email app will open pre-addressed to <strong>info@gabrielabueno.events</strong>. Nothing is sent automatically until you confirm inside your email app or WhatsApp.</p>
           </div>
         </form>
       </div>
     </section>
 
-    <!-- CTA FINAL -->
+    <!-- CONTACT -->
     <section class="contact" id="contact">
       <div class="wrap contact-inner">
         <div>
-          <div class="section-label" data-i18n="contactLabel">Hagamos que suceda</div>
-          <h2 data-i18n="contactTitle">Tu celebración india comienza aquí.</h2>
-          <p data-i18n="contactText">Estamos listas para escuchar tus ideas y ayudarte a planificar una celebración especial. Escríbenos y conversemos sobre tu evento.</p>
+          <div class="section-label" style="color: var(--gold-soft);">Let's Make It Happen</div>
+          <h2>Your celebration starts here.</h2>
+          <p>Reach out to discuss your dates, venue options, or multi-day production needs with our team.</p>
           <div class="contact-details">
             <a href="tel:+19412846931">+1 (941) 284-6931</a>
             <a href="https://wa.me/19412846931" target="_blank" rel="noopener">WhatsApp · +1 (941) 284-6931</a>
+            <a href="mailto:info@gabrielabueno.events">info@gabrielabueno.events</a>
           </div>
-          <a class="back" href="index.html" data-i18n="backHome">← Volver a la página principal</a>
         </div>
         <div class="contact-box">
-          <h3 data-i18n="boxTitle">Hablemos de tu celebración.</h3>
-          <p data-i18n="boxText">Cuéntanos qué tienes en mente. Será un placer ayudarte a convertirlo en un momento inolvidable.</p>
-          <a class="btn" href="https://wa.me/19412846931" target="_blank" rel="noopener" data-i18n="boxCta">Contactar por WhatsApp</a>
+          <h3>Back to the main agency site</h3>
+          <p>Explore our full-service event production areas, venues, portfolio, and FAQ.</p>
+          <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:20px;">
+            <a class="btn" href="index.html">Back to Home</a>
+            <a class="btn btn-outline" href="https://wa.me/19412846931" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
         </div>
       </div>
     </section>
@@ -616,205 +899,227 @@
 
   <footer class="footer">
     <div class="wrap footer-inner">
-      <span>© <span id="year"></span> Gabriela Bueno Events. <span data-i18n="rights">Todos los derechos reservados.</span></span>
-      <span data-i18n="footerTag">Celebraciones con intención y estilo.</span>
+      <span>© <span id="year"></span> Gabriela Bueno Event Production Agency. All rights reserved.</span>
+      <span>We plan. We design. We produce. You celebrate.</span>
     </div>
   </footer>
-  <a class="whatsapp" href="https://wa.me/19412846931" target="_blank" rel="noopener" data-i18n="whatsapp">WhatsApp</a>
+
+  <a class="whatsapp" href="https://wa.me/19412846931" target="_blank" rel="noopener">WhatsApp</a>
 
   <script>
-    /* ===== TRADUCCIONES ===== */
-    const translations = {
-      es: {
-        navHome:'Inicio',navCelebrations:'Celebraciones',navGallery:'Galería',navServices:'Servicios',navDesign:'Diseñar',navContact:'Contacto',
-        heroEyebrow:'Florida · Celebraciones indias con alma',heroTitle:'Tradiciones que<br>brillan con estilo.',heroText:'Mehndi, Haldi, Sangeet, boda y recepción: diseñamos cada celebración respetando tus tradiciones y elevando cada detalle con elegancia contemporánea.',heroCta:'Diseña tu celebración',heroMore:'Ver galería',heroNote:'Diseñado con intención · Celebrado con amor',
-        aboutLabel:'16 años de experiencia multicultural',aboutTitle:'Una celebración india merece una planificación extraordinaria.',aboutText:'Con base en Florida, Gabriela Bueno Events transforma tus tradiciones en celebraciones memorables. Diseñamos y coordinamos bodas indias, Mehndi, Haldi, Sangeet, recepciones y eventos multiculturales, cuidando cada detalle para que disfrutes cada momento.',aboutText2:'Cuéntanos qué imaginas y empecemos a darle forma.',aboutCta:'Hablemos',
-        celebrationsLabel:'Cada ritual, su momento',celebrationsTitle:'Las celebraciones que diseñamos.',celebrationsIntro:'Cada evento puede decorarse de forma independiente o diseñarse como parte de un tema coordinado.',c1Title:'Mehndi',c1Text:'Colores cálidos, flores, telas y rincones fotografiables para una tarde íntima y llena de detalles.',c2Title:'Haldi',c2Text:'Amarillos, naranjas y marigolds: una ceremonia luminosa con texturas, asientos y ambientación.',c3Title:'Sangeet',c3Text:'Escenario, iluminación y pista de baile para una noche llena de música, coreografías y energía.',c4Title:'Boda india',c4Text:'Mandap, alfombras, flores y paletas coordinadas para una ceremonia tradicional con acabado elegante.',c5Title:'Recepción',c5Text:'Draping de techo, escenario, mesas y centros de mesa para un cierre de lujo y celebraciones.',c6Title:'Eventos multiculturales',c6Text:'Baby showers, cumpleaños y celebraciones que mezclan dos culturas con respeto y armonía.',
-        galleryLabel:'Inspiración',galleryTitle:'Momentos que se quedan.',galleryText:'Una selección de inspiración para bodas y celebraciones indias.',servicesLabel:'Qué hacemos',servicesTitle:'Servicios signature.',servicesIntro:'Elementos que podemos incorporar a tu celebración, personalizados según tu tema y paleta.',sig1:'Draping de techo',sig1d:'Paneles de tela suspendidos con luces integradas para transformar el salón principal.',sig2:'Escenario y flores',sig2d:'Faldón de escenario con arreglos florales continuos y detalles temáticos.',sig3:'Mantelería',sig3d:'Combinación de al menos tres colores o texturas dentro de tu paleta para dar dimensión.',sig4:'Centros de mesa',sig4d:'Diseños a distintas alturas para crear profundidad y mantener una atmósfera cohesiva.',sig5:'Sillas y lazos',sig5d:'Fundas universales y lazos decorativos para coordinar con tu paleta y el draping.',sig6:'Lobby, túnel y cóctel',sig6d:'Draping de entrada, arcos iluminados, estilismo de bar e instalaciones temáticas.',sigNote:'Nota de venue: como se muestra en nuestras fotos, los paneles de tela no van de pared a pared. El tratamiento del techo se instala usando la estructura existente del venue, creando un efecto suspendido elegante en lugar de cobertura total.',
-        spacesLabel:'Experiencia del invitado',spacesTitle:'Cuatro espacios, una celebración.',spacesIntro:'Cada área puede decorarse de forma independiente o diseñarse como parte de un tema coordinado.',sp1:'Salón principal',sp1d:'Draping de techo, decoración de escenario, estilismo de mesas, fundas de sillas y draping de entrada interior.',sp2:'Lobby y bienvenida',sp2d:'Decoración de entrada, displays de bienvenida personalizados e instalaciones decorativas.',sp3:'Túnel conector',sp3d:'Arcos decorativos y pasajes iluminados que conectan los espacios del evento.',sp4:'Gym y área de cóctel',sp4d:'Draping de paredes, mesas de cóctel, decoración de bar e instalaciones temáticas.',
-        quizLabel:'Diseñemos tu celebración',quizTitle:'Cuéntanos sobre tu evento.',quizIntro:'Responde unas preguntas rápidas y prepararemos un resumen listo para enviarnos por WhatsApp o email. Así podremos entender tu celebración desde el primer contacto.',
-        next:'Continuar →',back:'← Atrás',submit:'Ver resumen →',
-        q1Title:'¿Qué están celebrando?',q1Sub:'Selecciona el tipo de celebración principal. Si tienen varias, podrás añadirlas en el paso 2.',q1OtherLabel:'Si elegiste "Otro", cuéntanos',q1Error:'Selecciona al menos una celebración para continuar.',
-        optMehndi:'Mehndi',optHaldi:'Haldi',optSangeet:'Sangeet',optWedding:'Boda india / Ceremonia',optReception:'Recepción',optEngagement:'Engagement / Compromiso',optBaby:'Baby shower / Cradle ceremony',optBirthday:'Cumpleaños',optMulticultural:'Evento multicultural',optOther:'Otro',
-        q2Title:'Fechas y logística',q2Sub:'Cuéntanos cuándo y dónde será la celebración. Si aún no tienes fecha o venue, no te preocupes: podemos ayudarte a definirlo.',q2Date:'Fecha principal del evento (aproximada)',q2Duration:'Duración estimada',q2Venue:'Venue o ciudad (si ya lo tienes)',q2Guests:'Número estimado de invitados',q2Indoor:'¿El evento será indoors, outdoors o mixto?',q2Days:'¿Cuántos eventos/celebraciones en total?',
-        q3Title:'Contexto cultural y tradiciones',q3Sub:'Cada familia celebra de manera única. Cuéntanos qué tradiciones son importantes para ustedes para que podamos honrarlas.',q3Region:'¿De qué región o estado de India proviene la familia?',q3Languages:'¿Qué idiomas se hablarán en el evento?',q3Family:'¿Habrá mezcla de dos culturas o tradiciones?',
-        tBaraat:'Baraat (procesión del novio)',tMandap:'Mandap / altar tradicional',tSaptapadi:'Saptapadi / Siete pasos',tVidaai:'Vidaai (despedida)',tMehndi:'Ceremonia de Mehndi',tHaldi:'Ceremonia de Haldi',tSangeet:'Performances de Sangeet',tReligious:'Ceremonia religiosa (Puja, etc.)',tGarba:'Ras-Garba / Dandiya',tOther:'Otra tradición',
-        q4Title:'Estilo y paleta de color',q4Sub:'Ayúdanos a imaginar la atmósfera visual de tu celebración.',q4Style:'Estilo visual',q4Palette:'Paleta de color',q4Inspiration:'Link de inspiración (Pinterest, Instagram, etc.)',
-        fMarigold:'Marigolds',fRoses:'Rosas',fJasmine:'Jazmín',fOrchids:'Orquídeas',fLotus:'Loto',fGreenery:'Follaje / Greenery',fArtificial:'Artificial / seda',fTeam:'A definir con el equipo',
-        q5Title:'Servicios y presupuesto',q5Sub:'Cuéntanos qué tipo de apoyo buscas y tu rango de presupuesto para orientar nuestra propuesta.',q5Budget:'Presupuesto estimado para decoración y planificación',q5Deadline:'¿Cuándo necesitas una propuesta?',q5Notes:'¿Algo más que debamos saber?',
-        sDesign:'Diseño y decoración',sFullPlanning:'Planificación completa',sDayCoordination:'Coordinación del día',sCeiling:'Draping de techo',sStage:'Escenario y flores',sLinens:'Mantelería y sillas',sCenterpieces:'Centros de mesa',sEntry:'Entrada / lobby / túnel',sLighting:'Iluminación',sCatering:'Catering (coordinación)',sEntertainment:'Entretenimiento / DJ / bailes',sPhoto:'Fotografía / video',
-        q6Title:'¿Cómo podemos contactarte?',q6Sub:'Con estos datos prepararemos tu resumen y podrás enviarlo por WhatsApp o email.',q6Name:'Nombre completo *',q6Email:'Correo electrónico *',q6Phone:'Teléfono / WhatsApp',q6Preferred:'¿Cómo prefieres que te contactemos?',q6BestTime:'Mejor horario para contactarte',q6Referral:'¿Cómo nos conociste?',q6Error:'Por favor completa tu nombre y correo electrónico.',
-        summaryTitle:'Revisa tu solicitud antes de enviarla.',sendWA:'Enviar por WhatsApp ↗',sendEmail:'Enviar por email ↗',edit:'← Editar',summaryNote:'Tu mensaje solo se enviará cuando confirmes en WhatsApp o en tu app de correo. No guardamos tus datos en ningún servidor.',
-        contactLabel:'Hagamos que suceda',contactTitle:'Tu celebración india comienza aquí.',contactText:'Estamos listas para escuchar tus ideas y ayudarte a planificar una celebración especial. Escríbenos y conversemos sobre tu evento.',boxTitle:'Hablemos de tu celebración.',boxText:'Cuéntanos qué tienes en mente. Será un placer ayudarte a convertirlo en un momento inolvidable.',boxCta:'Contactar por WhatsApp',backHome:'← Volver a la página principal',rights:'Todos los derechos reservados.',footerTag:'Celebraciones con intención y estilo.',whatsapp:'WhatsApp'
+    // Mobile Menu
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.remove('open')));
+
+    // Footer Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Custom Style & Palette Toggle
+    const styleSelect = document.getElementById('styleSelect');
+    const customStyleWrap = document.getElementById('customStyleWrap');
+    styleSelect.addEventListener('change', () => {
+      customStyleWrap.style.display = styleSelect.value === 'Custom' ? 'flex' : 'none';
+    });
+
+    const paletteSelect = document.getElementById('paletteSelect');
+    const customPaletteWrap = document.getElementById('customPaletteWrap');
+    paletteSelect.addEventListener('change', () => {
+      customPaletteWrap.style.display = paletteSelect.value === 'Custom' ? 'flex' : 'none';
+    });
+
+    // Decor Catalog Data
+    const catalogAreas = [
+      {
+        title: 'Main Ballroom (MB)',
+        items: [
+          ['MB01', 'Ceiling Draping'],
+          ['MB02', 'Stage Skirting & Floral Styling'],
+          ['MB03', 'Table Linens'],
+          ['MB04', 'Centerpieces'],
+          ['MB05', 'Chair Covers'],
+          ['MB06', 'Chair Sashes'],
+          ['MB07', 'Interior Entry & Wall Draping']
+        ]
       },
-      en: {
-        navHome:'Home',navCelebrations:'Celebrations',navGallery:'Gallery',navServices:'Services',navDesign:'Design',navContact:'Contact',
-        heroEyebrow:'Florida · Indian celebrations with soul',heroTitle:'Traditions that<br>shine in style.',heroText:'Mehndi, Haldi, Sangeet, wedding and reception: we design each celebration honoring your traditions and elevating every detail with contemporary elegance.',heroCta:'Design your celebration',heroMore:'View gallery',heroNote:'Designed with intention · Celebrated with love',
-        aboutLabel:'16 years of multicultural experience',aboutTitle:'An Indian celebration deserves extraordinary planning.',aboutText:'Based in Florida, Gabriela Bueno Events turns your traditions into memorable celebrations. We design and coordinate Indian weddings, Mehndi, Haldi, Sangeet, receptions and multicultural events, with thoughtful attention to every detail.',aboutText2:"Tell us what you envision and let's bring it to life.",aboutCta:"Let's talk",
-        celebrationsLabel:'Every ritual, its moment',celebrationsTitle:'The celebrations we design.',celebrationsIntro:'Each event can be decorated independently or designed as part of one coordinated theme.',c1Title:'Mehndi',c1Text:'Warm colors, flowers, fabrics and photo-ready corners for an intimate, detail-rich afternoon.',c2Title:'Haldi',c2Text:'Yellows, oranges and marigolds: a luminous ceremony with textures, seating and ambiance.',c3Title:'Sangeet',c3Text:'Stage, lighting and dance floor for a night full of music, choreography and energy.',c4Title:'Indian wedding',c4Text:'Mandap, carpets, flowers and coordinated palettes for a traditional ceremony with an elegant finish.',c5Title:'Reception',c5Text:'Ceiling draping, stage, tables and centerpieces for a luxurious closing celebration.',c6Title:'Multicultural events',c6Text:'Baby showers, birthdays and celebrations that blend two cultures with respect and harmony.',
-        galleryLabel:'Inspiration',galleryTitle:'Moments that stay.',galleryText:'A selection of inspiration for Indian weddings and celebrations.',servicesLabel:'What we do',servicesTitle:'Signature services.',servicesIntro:'Elements we can incorporate into your celebration, customized to your theme and palette.',sig1:'Ceiling draping',sig1d:'Suspended fabric panels with integrated lights to transform the main ballroom.',sig2:'Stage & florals',sig2d:'Stage skirting with continuous floral arrangements and themed details.',sig3:'Table linens',sig3d:'Combining at least three colors or textures within your palette for depth.',sig4:'Centerpieces',sig4d:'Designs at varying heights to create depth and keep a cohesive atmosphere.',sig5:'Chairs & sashes',sig5d:'Universal covers and decorative sashes to coordinate with your palette and draping.',sig6:'Lobby, tunnel & cocktail',sig6d:'Entry draping, illuminated arches, bar styling and themed installations.',sigNote:"Venue note: as shown in our photos, fabric panels do not run wall to wall. The ceiling treatment is installed using the venue's existing structure, creating an elegant suspended effect rather than full ceiling coverage.",
-        spacesLabel:'Guest experience',spacesTitle:'Four spaces, one celebration.',spacesIntro:'Each area can be decorated independently or designed as part of one coordinated theme.',sp1:'Main ballroom',sp1d:'Ceiling draping, stage decoration, table styling, chair covers and interior entrance draping.',sp2:'Lobby & welcome',sp2d:'Entrance decoration, personalized welcome displays and decorative installations.',sp3:'Connecting tunnel',sp3d:'Decorative arches and illuminated passageways connecting the event spaces.',sp4:'Gym & cocktail area',sp4d:'Wall draping, cocktail tables, bar decoration and themed installations.',
-        quizLabel:"Let's design your celebration",quizTitle:'Tell us about your event.',quizIntro:'Answer a few quick questions and we will prepare a summary ready to send via WhatsApp or email. This helps us understand your celebration from the very first contact.',
-        next:'Continue →',back:'← Back',submit:'View summary →',
-        q1Title:'What are you celebrating?',q1Sub:'Select the main celebration type. If you have several, you can add them in step 2.',q1OtherLabel:'If you chose "Other", tell us',q1Error:'Select at least one celebration to continue.',
-        optMehndi:'Mehndi',optHaldi:'Haldi',optSangeet:'Sangeet',optWedding:'Indian wedding / Ceremony',optReception:'Reception',optEngagement:'Engagement',optBaby:'Baby shower / Cradle ceremony',optBirthday:'Birthday',optMulticultural:'Multicultural event',optOther:'Other',
-        q2Title:'Dates & logistics',q2Sub:"Tell us when and where the celebration will be. If you don't have a date or venue yet, don't worry: we can help you define it.",q2Date:'Main event date (approximate)',q2Duration:'Estimated duration',q2Venue:'Venue or city (if you have one)',q2Guests:'Estimated number of guests',q2Indoor:'Will the event be indoors, outdoors or mixed?',q2Days:'How many events/celebrations in total?',
-        q3Title:'Cultural context & traditions',q3Sub:'Every family celebrates in a unique way. Tell us which traditions are important to you so we can honor them.',q3Region:'Which region or state of India is the family from?',q3Languages:'Which languages will be spoken at the event?',q3Family:'Will there be a mix of two cultures or traditions?',
-        tBaraat:'Baraat (groom procession)',tMandap:'Mandap / traditional altar',tSaptapadi:'Saptapadi / Seven steps',tVidaai:'Vidaai (farewell)',tMehndi:'Mehndi ceremony',tHaldi:'Haldi ceremony',tSangeet:'Sangeet performances',tReligious:'Religious ceremony (Puja, etc.)',tGarba:'Ras-Garba / Dandiya',tOther:'Other tradition',
-        q4Title:'Style & color palette',q4Sub:'Help us imagine the visual atmosphere of your celebration.',q4Style:'Visual style',q4Palette:'Color palette',q4Inspiration:'Inspiration link (Pinterest, Instagram, etc.)',
-        fMarigold:'Marigolds',fRoses:'Roses',fJasmine:'Jasmine',fOrchids:'Orchids',fLotus:'Lotus',fGreenery:'Greenery / Foliage',fArtificial:'Artificial / Silk',fTeam:'To define with the team',
-        q5Title:'Services & budget',q5Sub:'Tell us what kind of support you are looking for and your budget range to guide our proposal.',q5Budget:'Estimated budget for decoration and planning',q5Deadline:'When do you need a proposal?',q5Notes:'Anything else we should know?',
-        sDesign:'Design & decoration',sFullPlanning:'Full planning',sDayCoordination:'Day-of coordination',sCeiling:'Ceiling draping',sStage:'Stage & florals',sLinens:'Linens & chairs',sCenterpieces:'Centerpieces',sEntry:'Entry / lobby / tunnel',sLighting:'Lighting',sCatering:'Catering (coordination)',sEntertainment:'Entertainment / DJ / dances',sPhoto:'Photography / video',
-        q6Title:'How can we reach you?',q6Sub:'With these details we will prepare your summary and you can send it via WhatsApp or email.',q6Name:'Full name *',q6Email:'Email address *',q6Phone:'Phone / WhatsApp',q6Preferred:'How do you prefer we contact you?',q6BestTime:'Best time to contact you',q6Referral:'How did you find us?',q6Error:'Please complete your name and email.',
-        summaryTitle:'Review your request before sending.',sendWA:'Send via WhatsApp ↗',sendEmail:'Send via email ↗',edit:'← Edit',summaryNote:'Your message will only be sent when you confirm in WhatsApp or your email app. We do not store your data on any server.',
-        contactLabel:"Let's make it happen",contactTitle:'Your Indian celebration starts here.',contactText:"We're ready to hear your ideas and help you plan a special celebration. Send us a message and let's talk about your event.",boxTitle:"Let's talk about your celebration.",boxText:'Tell us what you have in mind. We would love to help turn it into an unforgettable moment.',boxCta:'Contact us on WhatsApp',backHome:'← Back to main page',rights:'All rights reserved.',footerTag:'Meaningful celebrations, beautifully planned.',whatsapp:'WhatsApp'
+      {
+        title: 'Lobby & Welcome (WE)',
+        items: [
+          ['WE01', 'Lobby Entry Draping'],
+          ['WE02', 'Lobby Decorative Styling'],
+          ['WE03', 'Welcome Display'],
+          ['WE04', 'Decorative Fountain']
+        ]
+      },
+      {
+        title: 'Connecting Tunnel (TE)',
+        items: [
+          ['TE01', 'Decorative Tunnel'],
+          ['TE02', 'Themed Tunnel Enhancements']
+        ]
+      },
+      {
+        title: 'Gym & Cocktail Area (CS)',
+        items: [
+          ['CS01', 'Gym Perimeter Wall Draping'],
+          ['CS02', 'Cocktail Table Styling'],
+          ['CS03', 'Bar Decorative Styling'],
+          ['CS04', 'Themed Decorative Installations']
+        ]
       }
-    };
+    ];
 
-    /* ===== IDIOMA ===== */
-    let currentLanguage = 'en';
+    const celebrationList = document.getElementById('celebrationList');
+    let celCounter = 0;
 
-    function setLanguage(language){
-      currentLanguage = language;
-      document.documentElement.lang = language;
-      document.querySelectorAll('[data-i18n]').forEach(element => {
-        const key = element.dataset.i18n;
-        if(translations[language][key]) element.innerHTML = translations[language][key];
+    function createCelebrationCard() {
+      celCounter++;
+      const card = document.createElement('div');
+      card.className = 'cel-item';
+      card.dataset.index = celCounter;
+
+      const areasHtml = catalogAreas.map(area => {
+        const checks = area.items.map(([code, label]) => `
+          <label class="check-item">
+            <input type="checkbox" class="cel-decor" value="${code} — ${label}">
+            <span><strong>${code}</strong>${label}</span>
+          </label>
+        `).join('');
+        return `<div class="area-group-title">${area.title}</div><div class="check-grid">${checks}</div>`;
+      }).join('');
+
+      card.innerHTML = `
+        <div class="cel-head">
+          <h4>Celebration #${celCounter}</h4>
+          <button type="button" class="btn-remove">Remove</button>
+        </div>
+        <div class="form-grid">
+          <label>
+            <span>Event Type</span>
+            <select class="cel-type">
+              <option value="Wedding">Wedding</option>
+              <option value="Engagement">Engagement</option>
+              <option value="Mehndi">Mehndi</option>
+              <option value="Sangeet">Sangeet</option>
+              <option value="Haldi">Haldi</option>
+              <option value="Ceremony">Ceremony</option>
+              <option value="Reception">Reception</option>
+              <option value="Birthday">Birthday</option>
+              <option value="Anniversary">Anniversary</option>
+              <option value="Other">Other</option>
+            </select>
+          </label>
+          <label>
+            <span>Celebration Name (optional)</span>
+            <input type="text" class="cel-name" placeholder="e.g., Welcome Dinner, Sangeet Night">
+          </label>
+          <label>
+            <span>Event Date</span>
+            <input type="date" class="cel-date">
+          </label>
+          <label>
+            <span>Estimated Duration</span>
+            <input type="text" class="cel-duration" placeholder="e.g., 4 hours, Full evening">
+          </label>
+        </div>
+        <div class="area-group">
+          ${areasHtml}
+        </div>
+      `;
+
+      card.querySelector('.btn-remove').addEventListener('click', () => {
+        if (celebrationList.children.length <= 1) {
+          alert('Please keep at least one celebration in your request.');
+          return;
+        }
+        card.remove();
+        renumberCelebrations();
+      });
+
+      celebrationList.appendChild(card);
+    }
+
+    function renumberCelebrations() {
+      [...celebrationList.querySelectorAll('.cel-item')].forEach((card, i) => {
+        card.querySelector('.cel-head h4').textContent = `Celebration #${i + 1}`;
       });
     }
 
-    setLanguage('en');
+    document.getElementById('addCelebrationBtn').addEventListener('click', createCelebrationCard);
 
-    /* ===== AÑO ===== */
-    document.getElementById('year').textContent = new Date().getFullYear();
+    // Initialize with one celebration card
+    createCelebrationCard();
 
-    /* ===== QUIZ INTERACTIVO ===== */
-    (() => {
-      const form = document.getElementById('indianQuiz');
-      if (!form) return;
-      const steps = [...form.querySelectorAll('.quiz-step')];
-      const progress = [...document.querySelectorAll('#quizProgress span')];
+    // Form Submit & Summary Builder
+    const form = document.getElementById('celebrationForm');
+    const summaryBox = document.getElementById('summaryBox');
+    const summaryText = document.getElementById('summaryText');
+    const sendWhatsAppBtn = document.getElementById('sendWhatsAppBtn');
+    const sendEmailBtn = document.getElementById('sendEmailBtn');
 
-      function showStep(n) {
-        steps.forEach(s => s.classList.toggle('active', +s.dataset.step === n));
-        progress.forEach((p, i) => p.classList.toggle('active', i < n));
-        const target = form.querySelector(`.quiz-step[data-step="${n}"]`);
-        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const name = document.getElementById('clientName').value.trim();
+      const email = document.getElementById('clientEmail').value.trim();
+
+      if (!name || !email) {
+        alert('Please enter your full name and email address before reviewing the summary.');
+        return;
       }
 
-      function validateStep(n) {
-        if (n === 1) {
-          const checked = form.querySelectorAll('input[name="celebrationType"]:checked');
-          const err = document.getElementById('errStep1');
-          if (checked.length === 0) { err.classList.add('show'); return false; }
-          err.classList.remove('show');
-        }
-        if (n === 6) {
-          const name = form.querySelector('input[name="clientName"]');
-          const email = form.querySelector('input[name="clientEmail"]');
-          const err = document.getElementById('errStep6');
-          if (!name.value.trim() || !email.value.trim() || !email.checkValidity()) {
-            err.classList.add('show'); return false;
-          }
-          err.classList.remove('show');
-        }
-        return true;
-      }
+      const lines = [];
+      lines.push('SOUTH ASIAN CELEBRATION REQUEST — GABRIELA BUENO EVENT PRODUCTION AGENCY');
+      lines.push('======================================================================');
+      lines.push('');
 
-      function getVal(name) {
-        const els = form.querySelectorAll(`[name="${name}"]`);
-        if (els.length > 1) return [...els].filter(e => e.checked).map(e => e.value);
-        const el = els[0];
-        return el ? el.value.trim() : '';
-      }
-      function getVals(name) {
-        return [...form.querySelectorAll(`[name="${name}"]:checked`)].map(e => e.value);
-      }
+      const cards = [...celebrationList.querySelectorAll('.cel-item')];
+      cards.forEach((card, idx) => {
+        const type = card.querySelector('.cel-type').value;
+        const cName = card.querySelector('.cel-name').value.trim();
+        const date = card.querySelector('.cel-date').value || 'To be defined';
+        const duration = card.querySelector('.cel-duration').value.trim() || 'Not specified';
+        const decor = [...card.querySelectorAll('.cel-decor:checked')].map(el => el.value);
 
-      function buildSummary() {
-        const L = currentLanguage === 'es';
-        const celebrations = getVals('celebrationType');
-        const other = getVal('celebrationOther');
-        const traditions = getVals('traditions');
-        const florals = getVals('florals');
-        const services = getVals('services');
-        const lines = [];
-        lines.push(L ? 'SOLICITUD DE CELEBRACIÓN INDIA — GABRIELA BUENO EVENTS' : 'INDIAN CELEBRATION REQUEST — GABRIELA BUENO EVENTS');
+        lines.push(`CELEBRATION #${idx + 1}: ${type}${cName ? ' — ' + cName : ''}`);
+        lines.push(`Date: ${date} | Duration: ${duration}`);
+        lines.push(`Selected Spaces & Decor: ${decor.length ? decor.join(', ') : 'None selected yet'}`);
         lines.push('');
-        lines.push(L ? `Celebración(es): ${celebrations.join(', ') || 'No especificado'}` : `Celebration(s): ${celebrations.join(', ') || 'Not specified'}`);
-        if (other) lines.push(L ? `Otra celebración: ${other}` : `Other celebration: ${other}`);
-        lines.push(L ? `Fecha principal: ${getVal('eventDate') || 'Por definir'}` : `Main date: ${getVal('eventDate') || 'To be defined'}`);
-        lines.push(L ? `Duración: ${getVal('duration') || 'No especificada'}` : `Duration: ${getVal('duration') || 'Not specified'}`);
-        lines.push(L ? `Venue / ciudad: ${getVal('venue') || 'Por definir'}` : `Venue / city: ${getVal('venue') || 'To be defined'}`);
-        lines.push(L ? `Invitados estimados: ${getVal('guests') || 'No especificado'}` : `Estimated guests: ${getVal('guests') || 'Not specified'}`);
-        lines.push(L ? `Setting: ${getVal('setting') || 'No especificado'}` : `Setting: ${getVal('setting') || 'Not specified'}`);
-        lines.push(L ? `Total de eventos: ${getVal('eventCount') || 'No especificado'}` : `Total events: ${getVal('eventCount') || 'Not specified'}`);
-        lines.push('');
-        lines.push(L ? 'CONTEXTO CULTURAL' : 'CULTURAL CONTEXT');
-        lines.push(L ? `Región de origen: ${getVal('region') || 'No especificada'}` : `Region of origin: ${getVal('region') || 'Not specified'}`);
-        lines.push(L ? `Idiomas: ${getVal('languages') || 'No especificados'}` : `Languages: ${getVal('languages') || 'Not specified'}`);
-        lines.push(L ? `Tradiciones: ${traditions.join(', ') || 'Por discutir'}` : `Traditions: ${traditions.join(', ') || 'To be discussed'}`);
-        lines.push(L ? `Mezcla cultural: ${getVal('culturalMix') || 'No especificada'}` : `Cultural mix: ${getVal('culturalMix') || 'Not specified'}`);
-        lines.push('');
-        lines.push(L ? 'ESTILO Y PALETA' : 'STYLE & PALETTE');
-        lines.push(L ? `Estilo: ${getVal('style') || 'No especificado'}` : `Style: ${getVal('style') || 'Not specified'}`);
-        lines.push(L ? `Paleta: ${getVal('palette') || 'No especificada'}` : `Palette: ${getVal('palette') || 'Not specified'}`);
-        lines.push(L ? `Flores: ${florals.join(', ') || 'Por discutir'}` : `Flowers: ${florals.join(', ') || 'To be discussed'}`);
-        lines.push(L ? `Inspiración: ${getVal('inspiration') || 'Ninguna'}` : `Inspiration: ${getVal('inspiration') || 'None'}`);
-        lines.push('');
-        lines.push(L ? 'SERVICIOS Y PRESUPUESTO' : 'SERVICES & BUDGET');
-        lines.push(L ? `Servicios: ${services.join(', ') || 'Por discutir'}` : `Services: ${services.join(', ') || 'To be discussed'}`);
-        lines.push(L ? `Presupuesto: ${getVal('budget') || 'Por discutir'}` : `Budget: ${getVal('budget') || 'To be discussed'}`);
-        lines.push(L ? `Plazo para propuesta: ${getVal('proposalDeadline') || 'No especificado'}` : `Proposal deadline: ${getVal('proposalDeadline') || 'Not specified'}`);
-        lines.push(L ? `Notas adicionales: ${getVal('extraNotes') || 'Ninguna'}` : `Additional notes: ${getVal('extraNotes') || 'None'}`);
-        lines.push('');
-        lines.push(L ? 'CONTACTO' : 'CONTACT');
-        lines.push(L ? `Nombre: ${getVal('clientName')}` : `Name: ${getVal('clientName')}`);
-        lines.push(L ? `Email: ${getVal('clientEmail')}` : `Email: ${getVal('clientEmail')}`);
-        lines.push(L ? `Teléfono: ${getVal('clientPhone') || 'No proporcionado'}` : `Phone: ${getVal('clientPhone') || 'Not provided'}`);
-        lines.push(L ? `Contacto preferido: ${getVal('preferredContact') || 'No especificado'}` : `Preferred contact: ${getVal('preferredContact') || 'Not specified'}`);
-        lines.push(L ? `Mejor horario: ${getVal('bestTime') || 'No especificado'}` : `Best time: ${getVal('bestTime') || 'Not specified'}`);
-        lines.push(L ? `Nos conoció por: ${getVal('referral') || 'No especificado'}` : `Found us via: ${getVal('referral') || 'Not specified'}`);
-        return lines.join('\n');
-      }
-
-      function updateSummary() {
-        const text = buildSummary();
-        document.getElementById('quizSummaryText').textContent = text;
-        const wa = 'https://wa.me/19412846931?text=' + encodeURIComponent(text);
-        const subject = currentLanguage === 'es'
-          ? 'Solicitud de celebración india — ' + getVal('clientName')
-          : 'Indian celebration request — ' + getVal('clientName');
-        const mail = 'mailto:jose@glamouranddesign.com,info@gabrielabueno.events?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(text);
-        document.getElementById('sendWhatsApp').href = wa;
-        document.getElementById('sendEmail').href = mail;
-      }
-
-      form.querySelectorAll('[data-next]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const current = +btn.closest('.quiz-step').dataset.step;
-          if (!validateStep(current)) return;
-          showStep(+btn.dataset.next);
-        });
-      });
-      form.querySelectorAll('[data-back]').forEach(btn => {
-        btn.addEventListener('click', () => showStep(+btn.dataset.back));
       });
 
-      form.addEventListener('submit', e => {
-        e.preventDefault();
-        if (!validateStep(6)) return;
-        updateSummary();
-        showStep(7);
-      });
+      const styleVal = styleSelect.value === 'Custom'
+        ? `Custom (${document.getElementById('customStyleInput').value.trim() || 'Not described'})`
+        : styleSelect.value;
+      const paletteVal = paletteSelect.value === 'Custom'
+        ? `Custom (${document.getElementById('customPaletteInput').value.trim() || 'Not described'})`
+        : paletteSelect.value;
 
-      toggle.addEventListener('click', () => {
-        const summaryStep = form.querySelector('.quiz-step[data-step="7"]');
-        if (summaryStep && summaryStep.classList.contains('active')) updateSummary();
-      });
+      lines.push('STYLE, PALETTE & TRADITIONS');
+      lines.push(`Style: ${styleVal}`);
+      lines.push(`Color Palette: ${paletteVal}`);
+      lines.push(`Inspiration Links: ${document.getElementById('inspirationLinks').value.trim() || 'None'}`);
+      lines.push(`Traditions (Optional): ${document.getElementById('traditionsInput').value.trim() || 'Not specified'}`);
+      lines.push('');
 
-      showStep(1);
-    })();
+      lines.push('CONTACT & LOGISTICS');
+      lines.push(`Name: ${name}`);
+      lines.push(`Email: ${email}`);
+      lines.push(`Phone / WhatsApp: ${document.getElementById('clientPhone').value.trim() || 'Not provided'}`);
+      lines.push(`Venue / City: ${document.getElementById('clientVenue').value.trim() || 'To be defined'}`);
+      lines.push(`Estimated Total Guests: ${document.getElementById('totalGuests').value || 'Not specified'}`);
+      lines.push(`Estimated Budget: ${document.getElementById('budgetRange').value}`);
+      lines.push(`Additional Comments: ${document.getElementById('extraComments').value.trim() || 'None'}`);
+
+      const fullText = lines.join('\n');
+      summaryText.textContent = fullText;
+
+      const subject = `Celebration Proposal Request — ${name} (${cards.length} event${cards.length > 1 ? 's' : ''})`;
+      sendWhatsAppBtn.href = 'https://wa.me/19412846931?text=' + encodeURIComponent(fullText);
+      sendEmailBtn.href = 'mailto:info@gabrielabueno.events?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(fullText);
+
+      summaryBox.classList.add('open');
+      summaryBox.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
   </script>
 </body>
 </html>
